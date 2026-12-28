@@ -1,10 +1,12 @@
 English · [简体中文](README.zh-CN.md)
 
-[![MindCraft · Switch AI tools. Keep the context. A change of travel dates, seven messages and six files.](docs/cover-en.png)](https://jerrycuz.github.io/MindCraft-Mac/)
+[![MindCraft · Switch AI tools. Keep the context. Bring selected chat history, files and next steps to a new AI or a teammate.](docs/cover-en.png)](https://jerrycuz.github.io/MindCraft-Mac/)
 
-**[Try the travel example](https://jerrycuz.github.io/MindCraft-Mac/)** · [Watch the 40-second demo](https://jerrycuz.github.io/MindCraft-Mac/#watch) · [See what arrives](https://jerrycuz.github.io/MindCraft-Mac/trip-en/READ_ME.html)
+**Take your chat history and context to another AI.** Choose an entire imported conversation or just the messages that matter. Add your files and a note about what’s decided and what’s next. MindCraft packs them into one ZIP on your Mac.
 
-Started planning in Claude and want to pick up in Codex? MindCraft puts the original messages you choose, your files and a note for the next step in one ZIP. A person or another AI can follow the conversation right up to the correction that changed the plan. You decide when and where to share it.
+A teammate can unzip it and open `READ_ME.html` in a browser. A local AI agent with access to MindCraft can verify the ZIP, then start with `FOR_AGENT/HANDOFF.md`. Both can check the original messages, corrections and any reasons you shared.
+
+**[Move your own chat](#move-your-own-chat)** · [Watch the 40-second demo](https://jerrycuz.github.io/MindCraft-Mac/#watch) · [Open a sample handoff](https://jerrycuz.github.io/MindCraft-Mac/trip-en/READ_ME.html)
 
 **[Download MindCraft for Mac](https://github.com/JerryCuZ/MindCraft-Mac/releases/download/v0.1-preview.1/MindCraft-macOS-arm64.zip)** · Free · Apple silicon only · 0.1 preview (249) · 15.4 MB · No sign-in
 
@@ -48,7 +50,9 @@ To revisit your copy, choose **Open materials → Saved handoffs → View handof
 
 [Releases](https://github.com/JerryCuZ/MindCraft-Mac/releases) · [Free use terms](LICENSE.md) · [Third-party notices](THIRD_PARTY.md)
 
-## From one AI to another
+## Move your own chat
+
+In MindCraft, choose **Add a conversation**. Pick a chat from Codex, Claude or DeepSeek, or choose **Paste text** for an excerpt from another tool. Attach any files you need separately.
 
 Say you’ve been planning a feature in Claude and you’re ready to build it in Codex. Here’s the exchange you want to bring along.
 
@@ -58,9 +62,9 @@ Say you’ve been planning a feature in Claude and you’re ready to build it in
 >
 > **You** — Let’s skip the PDF for now. Finance needs a CSV so they can edit the numbers.
 
-Select the whole conversation you imported or just those three messages. Add the current code and save the ZIP. Now you can ask Codex to “verify this ZIP with MindCraft, then build the export we agreed on.” It can see who said what, in order, and why PDF can wait.
+Include the correction along with the original request. Add the current code and a note asking for the CSV export. If Codex can use MindCraft on your Mac, try “Verify this ZIP with MindCraft, then build the export we agreed on.” A teammate can open the same handoff and see why PDF can wait.
 
-Check the preview for gaps or excerpts before sharing. Only the messages and files you select travel with your handoff note. Your draft stays on your Mac.
+Check the preview for gaps or excerpts before sharing. Only the messages and files you select travel with your note. Your draft stays on your Mac. The handoff gives the new chat context without syncing your accounts.
 
 ![One ZIP with a reading page for people and a guide for AI assistants.](brand/handoff.svg)
 

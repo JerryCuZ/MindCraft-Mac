@@ -1,10 +1,12 @@
 [English](README.md) · 简体中文
 
-[![MindCraft · 换个 AI，不用从头讲起。四人旅行改期，带上 7 条原话和 6 个文件。](docs/cover-zh.png)](https://jerrycuz.github.io/MindCraft-Mac/zh.html)
+[![MindCraft · 换个 AI，不用从头讲起。把选好的聊天记录、文件和交接说明交给新 AI 或接手的人。](docs/cover-zh.png)](https://jerrycuz.github.io/MindCraft-Mac/zh.html)
 
-**[打开旅行示例](https://jerrycuz.github.io/MindCraft-Mac/zh.html)**　·　[看 40 秒中文演示](https://jerrycuz.github.io/MindCraft-Mac/zh.html#watch)　·　[直接看收件页](https://jerrycuz.github.io/MindCraft-Mac/trip-zh/READ_ME.html)
+**换 AI 平台，把聊天记录和上下文一起带过去。** 选整段已导入的对话，或只选关键几句，附上相关文件，写下已经定了什么、接下来要做什么。MindCraft 会在 Mac 上把它们打成一个 ZIP。
 
-和 Claude 聊到一半，打算换到 Codex 接着做？MindCraft 把你选的对话原文、相关文件和下一步要求一起打成 ZIP。接手的人或 AI 能看到最初的想法，也能查到后来哪句话改了计划。由你决定何时分享、分享给谁。
+接手的人解压后，打开 `READ_ME.html` 就能读。能使用 MindCraft 的本机 AI 助手可以先验包，再从 `FOR_AGENT/HANDOFF.md` 开始。两边都能看到你选的原话、更正和你写下的理由。
+
+**[带上自己的聊天记录](#带上自己的聊天记录)**　·　[看 40 秒中文演示](https://jerrycuz.github.io/MindCraft-Mac/zh.html#watch)　·　[免安装体验收件页](https://jerrycuz.github.io/MindCraft-Mac/trip-zh/READ_ME.html)
 
 **[免费下载 Mac 版](https://github.com/JerryCuZ/MindCraft-Mac/releases/download/v0.1-preview.1/MindCraft-macOS-arm64.zip)** · 仅限 Apple 芯片 · 0.1 预览版（249）· 15.4 MB · 无需登录
 
@@ -48,7 +50,9 @@ SHA-256 `88134e07a769520e110aa302ce0ea75cdafcbe2983f9800e6bcf49b6d500c37a`
 
 [版本记录](https://github.com/JerryCuZ/MindCraft-Mac/releases) · [免费使用条款](LICENSE.zh-CN.md) · [第三方声明](THIRD_PARTY.md)
 
-## 在一个 AI 里讨论，换另一个接着做
+## 带上自己的聊天记录
+
+在 MindCraft 里点 **添加对话**，从 Codex、Claude 或 DeepSeek 选取对话。用的是其他平台？选 **粘贴文本**，把需要的片段贴进来。相关文件要另外添加。
 
 比如，你在 Claude 里讨论报表怎么导出，准备换到 Codex 写代码。中间有这么一段对话。
 
@@ -58,9 +62,9 @@ SHA-256 `88134e07a769520e110aa302ce0ea75cdafcbe2983f9800e6bcf49b6d500c37a`
 >
 > **你**　PDF 先不做了。财务还得改数字，给他们 CSV 就行。
 
-在 MindCraft 里，你可以选中整段已导入的对话，也可以只选这三句。带上最新的代码，保存 ZIP，交给 Codex 时说一句「先用 MindCraft 验包，再按我们商量好的方案做导出」。它能看到最初的想法，也能看到后来为什么只要 CSV。
+把最初的要求和最后那句改动一起选上，附上最新代码，在说明里写明要做 CSV 导出。如果 Mac 上的 Codex 能使用 MindCraft，就可以告诉它「先用 MindCraft 验包，再按我们商量好的方案做导出」。同事打开同一份交接包，也能看到为什么 PDF 先不做。
 
-发送前，在预览里留意有没有缺失的消息或节选。只有勾选的消息和文件会随说明一起发出，草稿留在自己的 Mac 上。
+发送前，预览一下有没有缺失的消息或节选。只有选中的消息和文件会随说明一起发出。草稿留在自己的 Mac 上，平台账号之间不会自动同步聊天记录。
 
 ![同一份 ZIP 里有给人看的阅读页，也有给 AI 助手的交接说明。](brand/handoff.svg)
 

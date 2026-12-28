@@ -15,7 +15,7 @@ MindCraft puts the conversation and files you choose in one ZIP. Your next assis
 
 **macOS may block the first launch.** This preview has no Apple Developer ID signature or notarization. The download from GitHub didn’t pass Gatekeeper’s default check on the test Mac.
 
-Want to see what arrives? [Download the examples](MindCraft-examples.zip?raw=true), unzip them and open `START.html`. This collection is for browsing. No app needed.
+Want to see what arrives? [Download the examples](https://github.com/JerryCuZ/MindCraft-Mac/raw/refs/heads/main/MindCraft-examples.zip), unzip them and open `START.html`. This collection is for browsing. No app needed.
 
 1. Unzip the download. If you already have MindCraft, keep your existing copy. For a first install, drag **MindCraft** into **Applications** and open it there.
 2. Choose a file you can share and write a sentence about what to do next. Preview the handoff and save the ZIP. No account or chat access needed.
@@ -78,7 +78,7 @@ Here’s the updated list.
 
 ## Try a handoff with a local AI agent
 
-Have MindCraft installed? [Download the gallery reply](examples/Gallery-return.zip?raw=true) to try it. You can also compare it with the [previous shift’s handoff](examples/Gallery.zip?raw=true) or try the [bookmark inventory](examples/书签.zip?raw=true).
+Have MindCraft installed? [Download the gallery reply](https://github.com/JerryCuZ/MindCraft-Mac/raw/refs/heads/main/examples/Gallery-return.zip) to try it. You can also compare it with the [previous shift’s handoff](https://github.com/JerryCuZ/MindCraft-Mac/raw/refs/heads/main/examples/Gallery.zip) or try the [bookmark inventory](https://github.com/JerryCuZ/MindCraft-Mac/raw/refs/heads/main/examples/%E4%B9%A6%E7%AD%BE.zip).
 
 If your assistant can run local commands on a Mac with MindCraft installed, give it the handoff ZIP and ask a question like this.
 

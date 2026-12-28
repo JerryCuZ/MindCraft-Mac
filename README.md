@@ -1,0 +1,80 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="brand/wordmark-light.svg">
+    <img src="brand/wordmark.svg" width="275" alt="MindCraft">
+  </picture>
+</p>
+
+<p align="center">English &nbsp;·&nbsp; <a href="README.zh-CN.md">简体中文</a></p>
+
+**Switch AI tools without starting over.**
+
+MindCraft puts the conversation and files you choose in one ZIP. Your next assistant can follow the original exchange, from your first question to the correction that changed the plan.
+
+**Mac app · Apple silicon** · In testing. The first release will be free to download here.
+
+Want to see what arrives? [Download the examples](MindCraft-examples.zip?raw=true), unzip them and open `START.html`. This collection is for browsing. No app needed.
+
+## From one AI to another
+
+Say you’ve been planning a feature in Claude and you’re ready to build it in Codex. Here’s the exchange you want to bring along.
+
+> **You** — Can we export the report as CSV and PDF?
+>
+> **Claude** — Should the PDF include the charts?
+>
+> **You** — Let’s skip the PDF for now. Finance needs a CSV so they can edit the numbers.
+
+Select the whole conversation you imported or just those three messages. Add the current code and save the ZIP. Now you can ask Codex to “verify this ZIP with MindCraft, then build the export we agreed on.” It can see who said what, in order, and why PDF can wait.
+
+Check the preview for gaps or excerpts before sharing. Only the messages and files you select travel with your handoff note. Your draft stays on your Mac.
+
+![One ZIP with a reading page for people and a guide for AI assistants.](brand/handoff.svg)
+
+**Moving to a chat that can’t open ZIPs?** Choose **Use in a chat AI** in the package preview. Upload the text copy and attach any files it lists separately.
+
+## Someone sent you a handoff?
+
+If you trust the sender, unpack the ZIP and open `READ_ME.html` in your browser. It works offline, even without MindCraft. Click a filename to see the original. Keep the folder together so the links work.
+
+To reply, just send back your edits and a note about anything that’s still open.
+
+<details>
+<summary>See an example from a gallery’s Friday shift</summary>
+
+The gallery had seven panels ready for review. Then the next shift sent an update.
+
+> We’ve set aside one more A-2. Friday’s review is still at 09:40 in Room S. Our request to store the panels in Room P on Monday was turned down.
+
+Here’s the updated list.
+
+| Panel | Total | Set aside | Ready for review |
+| --- | ---: | ---: | ---: |
+| A-02 | 7 | 2 | 5 |
+| A-2 | 3 | 2 | 1 |
+| A-08 | 2 | 0 | Out |
+
+**Six panels on Friday.** The extra A-2 is already set aside in the table. Only the team on duty can review the panels. Nothing’s cleared for publication or installation, and nobody needs to look for another storage room.
+
+</details>
+
+## Try a handoff with a local AI agent
+
+Have MindCraft installed? [Download the gallery reply](examples/Gallery-return.zip?raw=true) to try it. You can also compare it with the [previous shift’s handoff](examples/Gallery.zip?raw=true) or try the [bookmark inventory](examples/书签.zip?raw=true).
+
+If your assistant can run local commands on a Mac with MindCraft installed, give it the handoff ZIP and ask a question like this.
+
+> Use MindCraft to verify the ZIP before you read it. How many panels can we review on Friday? Show me how you counted them.
+
+After verification, the assistant can follow `FOR_AGENT/HANDOFF.md`. It doesn’t need a plugin or screen access for this. Verification checks the files. It can’t tell you who sent them.
+
+If you get stuck, open an issue in English or Chinese. A made-up example is enough. Please leave out real files, conversations, keys, paths and logs.
+
+<details>
+<summary>Check the offline examples download</summary>
+
+`MindCraft-examples.zip` · 64,047 bytes
+
+SHA-256 `427bb792b131b4a6ad13be99a7e4a18369caeea4173e82c23559a11a906e8d8c`
+
+</details>

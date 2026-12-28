@@ -1,21 +1,16 @@
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="brand/wordmark-light.svg">
-    <img src="brand/wordmark.svg" width="275" alt="MindCraft">
-  </picture>
-</p>
+English · [简体中文](README.zh-CN.md)
 
-<p align="center">English &nbsp;·&nbsp; <a href="README.zh-CN.md">简体中文</a></p>
+[![MindCraft · Switch AI tools. Keep the context. A change of travel dates, seven messages and six files.](docs/cover-en.png)](https://jerrycuz.github.io/MindCraft-Mac/)
 
-**Switch AI tools without starting over.**
+**[Try the travel example](https://jerrycuz.github.io/MindCraft-Mac/)** · [Watch the 40-second demo](https://jerrycuz.github.io/MindCraft-Mac/#watch) · [See what arrives](https://jerrycuz.github.io/MindCraft-Mac/trip-en/READ_ME.html)
 
-MindCraft puts the conversation and files you choose in one ZIP. Your next assistant can follow the original exchange, from your first question to the correction that changed the plan.
+Started planning in Claude and want to pick up in Codex? MindCraft puts the original messages you choose, your files and a note for the next step in one ZIP. A person or another AI can follow the conversation right up to the correction that changed the plan. You decide when and where to share it.
 
 **[Download MindCraft for Mac](https://github.com/JerryCuZ/MindCraft-Mac/releases/download/v0.1-preview.1/MindCraft-macOS-arm64.zip)** · Free · Apple silicon only · 0.1 preview (249) · 15.4 MB · No sign-in
 
 **Your Mac may block the first launch.** This preview has no Apple Developer ID signature or notarization. Gatekeeper blocked it on the test Mac.
 
-Want to see what arrives? [Download the examples](https://github.com/JerryCuZ/MindCraft-Mac/raw/refs/heads/main/MindCraft-examples.zip), unzip them and open `START.html`. This collection is for browsing. No app needed.
+Prefer to explore offline? [Download the gallery and bookmark examples](https://github.com/JerryCuZ/MindCraft-Mac/raw/refs/heads/main/MindCraft-examples.zip), unzip them and open `START.html`. This collection is for browsing. No app needed.
 
 **Just received a handoff?** No installation needed. If you trust the sender, extract the entire ZIP and open `READ_ME.html` in your browser.
 

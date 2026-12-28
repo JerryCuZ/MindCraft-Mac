@@ -1,21 +1,16 @@
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="brand/wordmark-light.svg">
-    <img src="brand/wordmark.svg" width="275" alt="MindCraft">
-  </picture>
-</p>
+[English](README.md) · 简体中文
 
-<p align="center"><a href="README.md">English</a> &nbsp;·&nbsp; 简体中文</p>
+[![MindCraft · 换个 AI，不用从头讲起。四人旅行改期，带上 7 条原话和 6 个文件。](docs/cover-zh.png)](https://jerrycuz.github.io/MindCraft-Mac/zh.html)
 
-**换个 AI，不用从头讲起。**
+**[打开旅行示例](https://jerrycuz.github.io/MindCraft-Mac/zh.html)**　·　[看 40 秒中文演示](https://jerrycuz.github.io/MindCraft-Mac/zh.html#watch)　·　[直接看收件页](https://jerrycuz.github.io/MindCraft-Mac/trip-zh/READ_ME.html)
 
-MindCraft 把你选的对话原文和相关文件一起打成一个 ZIP。换到另一个 AI 平台，之前你问了什么、AI 怎么回答、后来为什么改了主意，都能按顺序回看。
+和 Claude 聊到一半，打算换到 Codex 接着做？MindCraft 把你选的对话原文、相关文件和下一步要求一起打成 ZIP。接手的人或 AI 能看到最初的想法，也能查到后来哪句话改了计划。由你决定何时分享、分享给谁。
 
 **[免费下载 Mac 版](https://github.com/JerryCuZ/MindCraft-Mac/releases/download/v0.1-preview.1/MindCraft-macOS-arm64.zip)** · 仅限 Apple 芯片 · 0.1 预览版（249）· 15.4 MB · 无需登录
 
 **首次打开可能被拦截。** 此预览版没有 Apple Developer ID 签名，未经 Apple 公证。测试机上的 Gatekeeper 拦截了首次启动。
 
-想先看看对方会收到什么？[下载示例合集](https://github.com/JerryCuZ/MindCraft-Mac/raw/refs/heads/main/MindCraft-examples.zip)，解压后打开 `START.html`。合集只供浏览，不用装 App。
+想看别的场景？[下载画廊和书签示例合集](https://github.com/JerryCuZ/MindCraft-Mac/raw/refs/heads/main/MindCraft-examples.zip)，解压后打开 `START.html`。合集只供浏览，不用装 App。
 
 **只想读别人发来的交接包？** 无需安装。确认来源可信后，完整解压，打开 `READ_ME.html`。
 

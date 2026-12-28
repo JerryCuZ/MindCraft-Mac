@@ -34,11 +34,11 @@ SHA-256 `88134e07a769520e110aa302ce0ea75cdafcbe2983f9800e6bcf49b6d500c37a`
 
 To compare the file, type `shasum -a 256` and a space in Terminal, drag in the original ZIP and press Return. Stop if any of the 64 characters differ. A match checks the file’s contents. It can’t establish that the app is safe.
 
-On one Apple silicon Mac with macOS 27.2.1, the app opened a handoff after the exception and reopened normally. The listed minimum is macOS 11.3. First install on that version or a second Mac is untested.
+The test Mac already had a copy of MindCraft. On that Apple silicon Mac running macOS 27.2.1, the download opened a handoff after the exception and reopened normally. A clean install, a second Mac and the listed minimum of macOS 11.3 remain untested.
 
 </details>
 
-## Make your first handoff
+## Make your first handoff in the app
 
 In a blank draft, choose **Explore an example → Travel planning**. You can also find examples in **Help**. The example opens in its own window. You don’t need personal files or access to your chats.
 

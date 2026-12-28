@@ -13,23 +13,36 @@ MindCraft puts the conversation and files you choose in one ZIP. Your next assis
 
 **[Download MindCraft for Mac](https://github.com/JerryCuZ/MindCraft-Mac/releases/download/v0.1-preview.1/MindCraft-macOS-arm64.zip)** · Free · Apple silicon only · 0.1 preview (249) · 15.4 MB
 
-**macOS may block the first launch.** This preview has no Apple Developer ID signature or notarization. The download from GitHub didn’t pass Gatekeeper’s default check on the test Mac.
+**Your Mac may block the first launch.** This preview has no Apple Developer ID signature or notarization. Gatekeeper blocked it on the test Mac.
 
 Want to see what arrives? [Download the examples](https://github.com/JerryCuZ/MindCraft-Mac/raw/refs/heads/main/MindCraft-examples.zip), unzip them and open `START.html`. This collection is for browsing. No app needed.
 
-1. Unzip `MindCraft-macOS-arm64.zip`. If you already have MindCraft, keep your existing copy. For a first install, drag **MindCraft** into **Applications** and open it there.
-2. Choose a file you can share and write a sentence about what to do next. Preview the handoff and save the ZIP. No account or chat access needed.
+## Install on a Mac
+
+1. Choose **Download MindCraft for Mac** at the top and unzip `MindCraft-macOS-arm64.zip`. No GitHub account needed. The green **Code** button downloads repository files.
+2. Already have MindCraft? Keep your copy and try the examples above. For a first install, drag **MindCraft** to **Applications** and double-click it there.
+3. If the only warning says **Apple could not verify “MindCraft” is free of malware**, click **Done**. Stop if macOS reports damage, says the app will harm your Mac or detects malware.
+
+**After you click Done**, consider [a per-app exception](https://support.apple.com/en-us/102445) only if you trust the source and have verified that your download from `JerryCuZ/MindCraft-Mac` is intact. In **System Settings → Privacy & Security**, scroll to **Security**. Choose **Open Anyway** next to MindCraft and review the second prompt. macOS remembers this exception. If the option is missing or you’re unsure, stop and leave system protections on.
 
 <details>
-<summary>Mac can’t verify the developer?</summary>
+<summary>Check the download and macOS version</summary>
 
-Check that you downloaded `MindCraft-macOS-arm64.zip` from this page. If you trust the source, have checked the download and the only warning is about an unverified developer, see [Apple’s instructions](https://support.apple.com/en-us/102445) for **Open Anyway** under **System Settings → Privacy & Security**. If the option is missing or macOS reports damage or malware, stop. Leave system protections on.
-
-The app lists macOS 11.3 as its minimum. The download and Gatekeeper checks ran on one Apple silicon Mac running macOS 27.2.1. First launch on 11.3 or a second Mac is still untested.
+[Download the checksum](https://github.com/JerryCuZ/MindCraft-Mac/releases/download/v0.1-preview.1/SHA256SUMS.txt) · `MindCraft-macOS-arm64.zip`
 
 SHA-256 `88134e07a769520e110aa302ce0ea75cdafcbe2983f9800e6bcf49b6d500c37a`
 
+To compare the file, type `shasum -a 256` and a space in Terminal, drag in the original ZIP and press Return. Stop if any of the 64 characters differ. A match checks the file’s contents. It can’t establish that the app is safe.
+
+On one Apple silicon Mac with macOS 27.2.1, the app opened a handoff after the exception and reopened normally. The listed minimum is macOS 11.3. First install on that version or a second Mac is untested.
+
 </details>
+
+## Make your first handoff
+
+In a blank draft, choose **Explore an example → Travel planning**. You can also find examples in **Help**. The example opens in its own window. You don’t need personal files or access to your chats.
+
+Follow the prompts to review what’s checked and read the note. Click **Create handoff ZIP → Preview handoff → Save ZIP**. To see what the recipient gets, choose **Open materials** and select the ZIP you just saved.
 
 [Releases](https://github.com/JerryCuZ/MindCraft-Mac/releases) · [Free use terms](LICENSE.md) · [Third-party notices](THIRD_PARTY.md)
 

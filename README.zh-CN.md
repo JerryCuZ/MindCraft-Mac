@@ -13,23 +13,36 @@ MindCraft 把你选的对话原文和相关文件一起打成一个 ZIP。换到
 
 **[免费下载 Mac 版](https://github.com/JerryCuZ/MindCraft-Mac/releases/download/v0.1-preview.1/MindCraft-macOS-arm64.zip)** · 仅限 Apple 芯片 · 0.1 预览版（249）· 15.4 MB
 
-**首次打开可能被拦截。** 这个预览版没有 Apple Developer ID 签名，也未经过 Apple 公证。从 GitHub 下载的这份 App 没有通过测试机的 Gatekeeper 默认检查。
+**Mac 可能拦截首次启动。** 这个预览版没有 Apple Developer ID 签名，也未经过 Apple 公证。测试机上的 Gatekeeper 拦截了第一次启动。
 
 想先看看对方会收到什么？[下载示例合集](https://github.com/JerryCuZ/MindCraft-Mac/raw/refs/heads/main/MindCraft-examples.zip)，解压后打开 `START.html`。合集只供浏览，不用装 App。
 
-1. 解压 `MindCraft-macOS-arm64.zip`。如果已有同名应用，请保留原版，别覆盖。首次安装时，把 **MindCraft** 拖进「应用程序」，从那里打开。
-2. 选一份可以分享的文件，写一句接下来要做什么。预览后保存 ZIP。无需注册，也不用授权读取对话。
+## 首次安装
+
+1. 点页首的「免费下载 Mac 版」，解压 `MindCraft-macOS-arm64.zip`，无需登录 GitHub。绿色 **Code** 按钮下载的是仓库文件。
+2. 如果已有 MindCraft，请保留原版，先试上面的示例。首次安装时，把 **MindCraft** 拖到「应用程序」，再双击打开。
+3. 如果只提示 **Apple 无法验证 MindCraft 是否包含恶意软件**，点「完成」。如果提示已损坏、会损坏电脑或已检测到恶意软件，请停止。
+
+**点了「完成」之后**，只有在你信任来源，确认文件来自 `JerryCuZ/MindCraft-Mac` 且未经篡改时，才考虑[为这个 App 添加例外](https://support.apple.com/zh-cn/102445)。在 **系统设置 → 隐私与安全性** 中找到「安全性」，在 MindCraft 旁点「仍要打开」，再次核对提示。系统会记住例外。找不到该选项或有疑虑时请停止，保留系统保护。
 
 <details>
-<summary>Mac 提示无法验证开发者？</summary>
+<summary>核对下载文件和系统版本</summary>
 
-先确认你从本页下载了 `MindCraft-macOS-arm64.zip`。只在信任来源、核对过下载，且系统仅提示无法验证开发者时，才考虑按 [Apple 的说明](https://support.apple.com/zh-cn/102445)，在「系统设置 → 隐私与安全性」里为 MindCraft 选择「仍要打开」。如果没有该选项，或者系统提示应用已损坏或会危害电脑，请停止。无需关闭系统保护。
-
-应用声明的最低版本是 macOS 11.3。下载和系统检查在一台运行 macOS 27.2.1 的 Apple 芯片 Mac 上完成，尚未在最低版本或第二台 Mac 上验证首次启动。
+[下载校验值](https://github.com/JerryCuZ/MindCraft-Mac/releases/download/v0.1-preview.1/SHA256SUMS.txt) · `MindCraft-macOS-arm64.zip`
 
 SHA-256 `88134e07a769520e110aa302ce0ea75cdafcbe2983f9800e6bcf49b6d500c37a`
 
+想自行核对文件，可以在 Mac 的「终端」输入 `shasum -a 256`，加一个空格，把下载的原始 ZIP 拖进去，按回车。逐位比对结果和上面的 64 个字符。不一致就停止。校验值能核对文件，不能证明应用安全。
+
+在一台运行 macOS 27.2.1 的 Apple 芯片 Mac 上，单独确认后能打开交接包，再次启动未被拦截。应用声明的最低版本为 macOS 11.3。该版本和第二台 Mac 的首次安装尚未实测。
+
 </details>
+
+## 试做第一份交接包
+
+在空白草稿点 **浏览交接示例 → 旅行规划**，或从「帮助」菜单进入。英文示例会在新窗口打开，无需导入私人文件或授权读取聊天。
+
+按「下一步」核对勾选和说明，点 **生成交接包 → 预览交接包 → 保存 ZIP**。想看看对方会收到什么？在「打开材料」里选择刚保存的 ZIP。
 
 [版本记录](https://github.com/JerryCuZ/MindCraft-Mac/releases) · [免费使用条款](LICENSE.zh-CN.md) · [第三方声明](THIRD_PARTY.md)
 

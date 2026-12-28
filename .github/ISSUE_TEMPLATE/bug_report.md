@@ -1,12 +1,15 @@
 ---
 name: Report a problem
-about: Tell us where you got stuck. English and Chinese are welcome.
+about: For help using MindCraft. For security or privacy concerns, use Security instead.
 title: ''
 labels: ''
 assignees: ''
 ---
 
-Please use invented examples. Leave out real handoffs, chat transcripts, access keys, local paths and logs. Remove identifying details from screenshots.
+If something you left unchecked was included, stop sharing the ZIP. Report it privately under Security → Report a vulnerability. Don't describe it here.
+如果发现未选内容被带出，请停止分享，改用 Security → Report a vulnerability 私下报告。
+
+For ordinary problems, use a made-up example. Leave out real handoffs, conversations, keys, paths, screenshots and logs.
 
 **What were you trying to do?**
 

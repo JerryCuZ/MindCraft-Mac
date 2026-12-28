@@ -11,19 +11,24 @@
 
 MindCraft 把你选的对话原文和相关文件一起打成一个 ZIP。换到另一个 AI 平台，之前你问了什么、AI 怎么回答、后来为什么改了主意，都能按顺序回看。
 
-**[免费下载 Mac 版](https://github.com/JerryCuZ/MindCraft-Mac/releases/download/v0.1-preview.1/MindCraft-macOS-arm64.zip)** · 仅限 Apple 芯片 · 0.1 预览版（249）· 15.4 MB
+**[免费下载 Mac 版](https://github.com/JerryCuZ/MindCraft-Mac/releases/download/v0.1-preview.1/MindCraft-macOS-arm64.zip)** · 仅限 Apple 芯片 · 0.1 预览版（249）· 15.4 MB · 无需登录
 
-**Mac 可能拦截首次启动。** 这个预览版没有 Apple Developer ID 签名，也未经过 Apple 公证。测试机上的 Gatekeeper 拦截了第一次启动。
+**首次打开可能被拦截。** 此预览版没有 Apple Developer ID 签名，未经 Apple 公证。测试机上的 Gatekeeper 拦截了首次启动。
 
 想先看看对方会收到什么？[下载示例合集](https://github.com/JerryCuZ/MindCraft-Mac/raw/refs/heads/main/MindCraft-examples.zip)，解压后打开 `START.html`。合集只供浏览，不用装 App。
 
+**只想读别人发来的交接包？** 无需安装。确认来源可信后，完整解压，打开 `READ_ME.html`。
+
 ## 首次安装
 
-1. 点页首的「免费下载 Mac 版」，解压 `MindCraft-macOS-arm64.zip`，无需登录 GitHub。绿色 **Code** 按钮下载的是仓库文件。
-2. 如果已有 MindCraft，请保留原版，先试上面的示例。首次安装时，把 **MindCraft** 拖到「应用程序」，再双击打开。
-3. 如果只提示 **Apple 无法验证 MindCraft 是否包含恶意软件**，点「完成」。如果提示已损坏、会损坏电脑或已检测到恶意软件，请停止。
+已经装过 MindCraft？请保留原版，直接试做下面的旅行交接。
 
-**点了「完成」之后**，只有在你信任来源，确认文件来自 `JerryCuZ/MindCraft-Mac` 且未经篡改时，才考虑[为这个 App 添加例外](https://support.apple.com/zh-cn/102445)。在 **系统设置 → 隐私与安全性** 中找到「安全性」，在 MindCraft 旁点「仍要打开」，再次核对提示。系统会记住例外。找不到该选项或有疑虑时请停止，保留系统保护。
+1. 点页首的「免费下载 Mac 版」，在「下载」中双击 `MindCraft-macOS-arm64.zip` 解压。绿色 **Code** 按钮下载的是仓库文件。
+2. 把解压出来的 **MindCraft** 拖到「应用程序」，从那里双击打开。正常打开就可以试做第一份交接包了。
+
+**如果只提示 Apple 无法验证 MindCraft 是否包含恶意软件**，请点「完成」。若提示应用已损坏、会损坏电脑或已检测到恶意软件，请停止。
+
+只有在你信任来源，确认下载来自 `JerryCuZ/MindCraft-Mac` 且文件完整时，才考虑[为这个 App 添加例外](https://support.apple.com/zh-cn/102445)。在 **系统设置 → 隐私与安全性 → 安全性** 找到 MindCraft 旁的「仍要打开」，再次核对提示。系统会记住例外。没有这个选项或拿不准时，请保留系统保护，改看上面的免安装示例。
 
 <details>
 <summary>核对下载文件和系统版本</summary>
@@ -40,9 +45,11 @@ SHA-256 `88134e07a769520e110aa302ce0ea75cdafcbe2983f9800e6bcf49b6d500c37a`
 
 ## 在 App 里试做第一份交接包
 
-在空白草稿点 **浏览交接示例 → 旅行规划**，或从「帮助」菜单进入。英文示例会在新窗口打开，无需导入私人文件或授权读取聊天。
+1. 在空白草稿选 **浏览交接示例 → 旅行规划**。已有草稿时从「帮助」进入。英文示例会在新窗口打开，不用导入私人文件或授权读取聊天。
+2. 点 **下一步**。默认选中 6 个文件、7 条记录，`private` 文件夹没勾选。再点 **下一步**，读一下写好的交接说明。
+3. 点 **生成交接包**，用 **预览交接包** 看看对方会收到什么。确认后点 **保存 ZIP**。文件保存在你的 Mac 上，由你决定发给谁。
 
-按「下一步」核对勾选和说明，点 **生成交接包 → 预览交接包 → 保存 ZIP**。想看看对方会收到什么？在「打开材料」里选择刚保存的 ZIP。
+想再看一遍？选 **打开材料 → 本机保存的交接包 → 查看交接包**，不用重新找文件。
 
 [版本记录](https://github.com/JerryCuZ/MindCraft-Mac/releases) · [免费使用条款](LICENSE.zh-CN.md) · [第三方声明](THIRD_PARTY.md)
 
@@ -66,9 +73,11 @@ SHA-256 `88134e07a769520e110aa302ce0ea75cdafcbe2983f9800e6bcf49b6d500c37a`
 
 ## 收到交接包，怎么打开？
 
-确认来源可信后，完整解压 ZIP，双击 `READ_ME.html`，用浏览器就能离线阅读。想看原件，点文件名就行。把解压出来的文件放在一起，页面上的链接才能正常打开。
+**用浏览器**　确认来源可信后，完整解压 ZIP，双击 `READ_ME.html`。点文件名就能看原件。把解压出来的文件放在一起，链接才能正常打开。
 
-如果改了文件，把改好的那份发回去，再说说还有什么没定下来就好。读和回都不需要安装 MindCraft。
+**用 MindCraft**　点 **打开材料 → 选择收到的材料**，选原始 ZIP，再点 **阅读、回复或解压**。只想阅读时，无需建立工作文件夹。
+
+没有 App 也能回复。把改好的文件发回去，再说说还有什么没定下来就好。
 
 <details>
 <summary>看个例子，周五画廊要审几块展板？</summary>
@@ -101,7 +110,11 @@ SHA-256 `88134e07a769520e110aa302ce0ea75cdafcbe2983f9800e6bcf49b6d500c37a`
 
 验包后，助手可以从 `FOR_AGENT/HANDOFF.md` 开始读。这个任务不用装插件，也不用授权控制屏幕。验包能核对文件是否完整，发件人身份还得自己确认。
 
-哪里用起来不顺手？欢迎在 Issues 里用中文或英文告诉我。举个虚构的例子就好，请别贴真实对话、文件、密钥、路径或日志。
+## 遇到问题？
+
+**安全或隐私问题请[私下报告](https://github.com/JerryCuZ/MindCraft-Mac/security/advisories/new)。** 如果没勾选的内容出现在包里，先停止分享。[查看报告说明](SECURITY.md)
+
+一般使用问题可以[公开提问](https://github.com/JerryCuZ/MindCraft-Mac/issues/new/choose)。举个虚构的例子就好，请别贴真实文件、聊天记录或日志。
 
 <details>
 <summary>核对示例合集的大小和 SHA-256</summary>

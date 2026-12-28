@@ -11,19 +11,24 @@
 
 MindCraft puts the conversation and files you choose in one ZIP. Your next assistant can follow the original exchange, from your first question to the correction that changed the plan.
 
-**[Download MindCraft for Mac](https://github.com/JerryCuZ/MindCraft-Mac/releases/download/v0.1-preview.1/MindCraft-macOS-arm64.zip)** · Free · Apple silicon only · 0.1 preview (249) · 15.4 MB
+**[Download MindCraft for Mac](https://github.com/JerryCuZ/MindCraft-Mac/releases/download/v0.1-preview.1/MindCraft-macOS-arm64.zip)** · Free · Apple silicon only · 0.1 preview (249) · 15.4 MB · No sign-in
 
 **Your Mac may block the first launch.** This preview has no Apple Developer ID signature or notarization. Gatekeeper blocked it on the test Mac.
 
 Want to see what arrives? [Download the examples](https://github.com/JerryCuZ/MindCraft-Mac/raw/refs/heads/main/MindCraft-examples.zip), unzip them and open `START.html`. This collection is for browsing. No app needed.
 
+**Just received a handoff?** No installation needed. If you trust the sender, extract the entire ZIP and open `READ_ME.html` in your browser.
+
 ## Install on a Mac
 
-1. Choose **Download MindCraft for Mac** at the top and unzip `MindCraft-macOS-arm64.zip`. No GitHub account needed. The green **Code** button downloads repository files.
-2. Already have MindCraft? Keep your copy and try the examples above. For a first install, drag **MindCraft** to **Applications** and double-click it there.
-3. If the only warning says **Apple could not verify “MindCraft” is free of malware**, click **Done**. Stop if macOS reports damage, says the app will harm your Mac or detects malware.
+Already have MindCraft? Keep your copy and try the travel example below.
 
-**After you click Done**, consider [a per-app exception](https://support.apple.com/en-us/102445) only if you trust the source and have verified that your download from `JerryCuZ/MindCraft-Mac` is intact. In **System Settings → Privacy & Security**, scroll to **Security**. Choose **Open Anyway** next to MindCraft and review the second prompt. macOS remembers this exception. If the option is missing or you’re unsure, stop and leave system protections on.
+1. Choose **Download MindCraft for Mac** above. In Downloads, double-click `MindCraft-macOS-arm64.zip` to unzip it. The green **Code** button downloads repository files.
+2. Drag **MindCraft** into **Applications** and double-click it there. If it opens, you’re ready for your first handoff.
+
+If the only warning says **Apple could not verify “MindCraft” is free of malware**, click **Done**. Stop if macOS reports damage, says the app will harm your Mac or detects malware.
+
+Only consider [an exception for MindCraft](https://support.apple.com/en-us/102445) if you trust the source and have verified that your download from `JerryCuZ/MindCraft-Mac` is intact. Go to **System Settings → Privacy & Security → Security**. Choose **Open Anyway** next to MindCraft and review the second prompt. macOS remembers this exception. If that option is missing or you’re unsure, leave protections on and try the offline examples above.
 
 <details>
 <summary>Check the download and macOS version</summary>
@@ -40,9 +45,11 @@ The test Mac already had a copy of MindCraft. On that Apple silicon Mac running 
 
 ## Make your first handoff in the app
 
-In a blank draft, choose **Explore an example → Travel planning**. You can also find examples in **Help**. The example opens in its own window. You don’t need personal files or access to your chats.
+1. In a blank draft, choose **Explore an example → Travel planning**. Already working on a draft? Use the **Help** menu. The example opens in its own window without needing your files or chat history.
+2. Choose **Next: choose what to share**. You’ll see 6 files and 7 records selected. The `private` folder stays unchecked. Choose **Continue to instructions** to read the prepared note.
+3. Click **Create handoff ZIP**, then **Preview handoff** to see what the recipient will get. Click **Save ZIP** when you’re ready. The file stays on your Mac until you share it.
 
-Follow the prompts to review what’s checked and read the note. Click **Create handoff ZIP → Preview handoff → Save ZIP**. To see what the recipient gets, choose **Open materials** and select the ZIP you just saved.
+To revisit your copy, choose **Open materials → Saved handoffs → View handoff**.
 
 [Releases](https://github.com/JerryCuZ/MindCraft-Mac/releases) · [Free use terms](LICENSE.md) · [Third-party notices](THIRD_PARTY.md)
 
@@ -66,9 +73,11 @@ Check the preview for gaps or excerpts before sharing. Only the messages and fil
 
 ## Someone sent you a handoff?
 
-If you trust the sender, unpack the ZIP and open `READ_ME.html` in your browser. It works offline, even without MindCraft. Click a filename to see the original. Keep the folder together so the links work.
+**In a browser** · If you trust the sender, extract the ZIP and open `READ_ME.html`. Click a filename to see the original. Keep the folder together so the links work.
 
-To reply, just send back your edits and a note about anything that’s still open.
+**In MindCraft** · Choose **Open materials → Choose files or folders**, select the original ZIP, then click **Read, reply or extract**. You can read it without creating a work folder.
+
+To reply without the app, send back your edits and a note about anything that’s still open.
 
 <details>
 <summary>See an example from a gallery’s Friday shift</summary>
@@ -101,7 +110,11 @@ If your assistant can run local commands on a Mac with MindCraft installed, give
 
 After verification, the assistant can follow `FOR_AGENT/HANDOFF.md`. It doesn’t need a plugin or screen access for this. Verification checks the files. It can’t tell you who sent them.
 
-If you get stuck, open an issue in English or Chinese. A made-up example is enough. Please leave out real files, conversations, keys, paths and logs.
+## Need help?
+
+**[Report security or privacy problems privately](https://github.com/JerryCuZ/MindCraft-Mac/security/advisories/new).** If something you left unchecked appears in the ZIP, stop sharing it. [What to include](SECURITY.md)
+
+For help using MindCraft, [open a public issue](https://github.com/JerryCuZ/MindCraft-Mac/issues/new/choose) in English or Chinese. Use a made-up example and leave out real files, conversations and logs.
 
 <details>
 <summary>Check the offline examples download</summary>

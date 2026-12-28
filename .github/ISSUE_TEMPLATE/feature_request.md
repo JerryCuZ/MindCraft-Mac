@@ -6,6 +6,9 @@ labels: ''
 assignees: ''
 ---
 
+Security or privacy problem? Please use Security → Report a vulnerability.
+安全或隐私问题请改用 Security → Report a vulnerability 私下报告。
+
 **What would you like to accomplish?**
 
 

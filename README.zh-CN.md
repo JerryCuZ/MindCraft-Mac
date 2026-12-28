@@ -17,7 +17,7 @@ MindCraft 把你选的对话原文和相关文件一起打成一个 ZIP。换到
 
 想先看看对方会收到什么？[下载示例合集](https://github.com/JerryCuZ/MindCraft-Mac/raw/refs/heads/main/MindCraft-examples.zip)，解压后打开 `START.html`。合集只供浏览，不用装 App。
 
-1. 解压 ZIP。如果已有同名应用，请保留原版，别覆盖。首次安装时，把 **MindCraft** 拖进「应用程序」，从那里打开。
+1. 解压 `MindCraft-macOS-arm64.zip`。如果已有同名应用，请保留原版，别覆盖。首次安装时，把 **MindCraft** 拖进「应用程序」，从那里打开。
 2. 选一份可以分享的文件，写一句接下来要做什么。预览后保存 ZIP。无需注册，也不用授权读取对话。
 
 <details>
@@ -78,7 +78,9 @@ SHA-256 `88134e07a769520e110aa302ce0ea75cdafcbe2983f9800e6bcf49b6d500c37a`
 
 ## 用一份交接包试试本机 AI 助手
 
-已经装好 MindCraft？[单独下载画廊回件](https://github.com/JerryCuZ/MindCraft-Mac/raw/refs/heads/main/examples/Gallery-return.zip)，用它试试验包。想看看哪一项改了，可以再取[上一班的原包](https://github.com/JerryCuZ/MindCraft-Mac/raw/refs/heads/main/examples/Gallery.zip)。还有一份[书签清点](https://github.com/JerryCuZ/MindCraft-Mac/raw/refs/heads/main/examples/%E4%B9%A6%E7%AD%BE.zip)的例子。
+- [画廊回件](https://github.com/JerryCuZ/MindCraft-Mac/raw/refs/heads/main/examples/Gallery-return.zip)　试下面的问题，只需这份 ZIP。
+- [上一班的原包](https://github.com/JerryCuZ/MindCraft-Mac/raw/refs/heads/main/examples/Gallery.zip)　和回件对照，找出哪一行改了。
+- [书签清点](https://github.com/JerryCuZ/MindCraft-Mac/raw/refs/heads/main/examples/%E4%B9%A6%E7%AD%BE.zip)　换个中文例子，试算可用数量。
 
 如果 Mac 上装了 MindCraft，AI 助手也能在本机运行命令，可以把交接包交给它，试着这样问。
 

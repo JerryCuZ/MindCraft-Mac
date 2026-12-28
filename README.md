@@ -11,9 +11,27 @@
 
 MindCraft puts the conversation and files you choose in one ZIP. Your next assistant can follow the original exchange, from your first question to the correction that changed the plan.
 
-**Mac app · Apple silicon** · In testing. The first release will be free to download here.
+**[Download MindCraft for Mac](https://github.com/JerryCuZ/MindCraft-Mac/releases/download/v0.1-preview.1/MindCraft-macOS-arm64.zip)** · Free · Apple silicon only · 0.1 preview (249) · 15.4 MB
+
+**macOS may block the first launch.** This preview has no Apple Developer ID signature or notarization. The download from GitHub didn’t pass Gatekeeper’s default check on the test Mac.
 
 Want to see what arrives? [Download the examples](MindCraft-examples.zip?raw=true), unzip them and open `START.html`. This collection is for browsing. No app needed.
+
+1. Unzip the download. If you already have MindCraft, keep your existing copy. For a first install, drag **MindCraft** into **Applications** and open it there.
+2. Choose a file you can share and write a sentence about what to do next. Preview the handoff and save the ZIP. No account or chat access needed.
+
+<details>
+<summary>Mac can’t verify the developer?</summary>
+
+Check that you downloaded `MindCraft-macOS-arm64.zip` from this page. If you trust the source, have checked the download and the only warning is about an unverified developer, see [Apple’s instructions](https://support.apple.com/en-us/102445) for **Open Anyway** under **System Settings → Privacy & Security**. If the option is missing or macOS reports damage or malware, stop. Leave system protections on.
+
+The app lists macOS 11.3 as its minimum. The download and Gatekeeper checks ran on one Apple silicon Mac running macOS 27.2.1. First launch on 11.3 or a second Mac is still untested.
+
+SHA-256 `88134e07a769520e110aa302ce0ea75cdafcbe2983f9800e6bcf49b6d500c37a`
+
+</details>
+
+[Releases](https://github.com/JerryCuZ/MindCraft-Mac/releases) · [Free use terms](LICENSE.md) · [Third-party notices](THIRD_PARTY.md)
 
 ## From one AI to another
 

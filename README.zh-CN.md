@@ -11,9 +11,27 @@
 
 MindCraft 把你选的对话原文和相关文件一起打成一个 ZIP。换到另一个 AI 平台，之前你问了什么、AI 怎么回答、后来为什么改了主意，都能按顺序回看。
 
-**Mac 版 · 适用于 Apple 芯片**　目前还在测试。发布后可以直接在这里免费下载。
+**[免费下载 Mac 版](https://github.com/JerryCuZ/MindCraft-Mac/releases/download/v0.1-preview.1/MindCraft-macOS-arm64.zip)** · 仅限 Apple 芯片 · 0.1 预览版（249）· 15.4 MB
+
+**首次打开可能被拦截。** 这个预览版没有 Apple Developer ID 签名，也未经过 Apple 公证。从 GitHub 下载的这份 App 没有通过测试机的 Gatekeeper 默认检查。
 
 想先看看对方会收到什么？[下载示例合集](MindCraft-examples.zip?raw=true)，解压后打开 `START.html`。合集只供浏览，不用装 App。
+
+1. 解压 ZIP。如果已有同名应用，请保留原版，别覆盖。首次安装时，把 **MindCraft** 拖进「应用程序」，从那里打开。
+2. 选一份可以分享的文件，写一句接下来要做什么。预览后保存 ZIP。无需注册，也不用授权读取对话。
+
+<details>
+<summary>Mac 提示无法验证开发者？</summary>
+
+先确认你从本页下载了 `MindCraft-macOS-arm64.zip`。只在信任来源、核对过下载，且系统仅提示无法验证开发者时，才考虑按 [Apple 的说明](https://support.apple.com/zh-cn/102445)，在「系统设置 → 隐私与安全性」里为 MindCraft 选择「仍要打开」。如果没有该选项，或者系统提示应用已损坏或会危害电脑，请停止。无需关闭系统保护。
+
+应用声明的最低版本是 macOS 11.3。下载和系统检查在一台运行 macOS 27.2.1 的 Apple 芯片 Mac 上完成，尚未在最低版本或第二台 Mac 上验证首次启动。
+
+SHA-256 `88134e07a769520e110aa302ce0ea75cdafcbe2983f9800e6bcf49b6d500c37a`
+
+</details>
+
+[版本记录](https://github.com/JerryCuZ/MindCraft-Mac/releases) · [免费使用条款](LICENSE.zh-CN.md) · [第三方声明](THIRD_PARTY.md)
 
 ## 在一个 AI 里讨论，换另一个接着做
 

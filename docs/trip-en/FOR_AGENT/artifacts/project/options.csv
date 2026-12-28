@@ -1,0 +1,3 @@
+id,name,nightly_room_usd,rooms,step_free,walk_to_station_min,quote_date,valid_through
+H1,Hill House,150,2,false,25,2026-10-01,2026-10-10
+H2,Station Lodge,190,2,true,5,2026-10-15,2026-10-31

@@ -1,0 +1,1 @@
+Create revised-itinerary.md and budget.csv. State dates, people, nights, currency, included/excluded cost categories, assumptions and unconfirmed items. Cite evidence for changes. A plan is not a booking confirmation.

@@ -1,0 +1,83 @@
+{
+  "created_at": "2026-12-28T05:48:01.580343Z",
+  "entrypoint": "READ_ME.html",
+  "execution_status": "not-verified",
+  "files": [
+    {
+      "path": "FOR_AGENT/HANDOFF.md",
+      "sha256": "fabcce5f71c249a0fc881a129f836bb86cd36cfdbb9cae8276760ed4c0cfe825",
+      "size": 6752
+    },
+    {
+      "path": "FOR_AGENT/START_HERE.md",
+      "sha256": "283a61bb1b519aab271e2003a99b1cea18a2f89d8ef71f39c62b6b15bcaa37cc",
+      "size": 66
+    },
+    {
+      "path": "FOR_AGENT/artifacts/project/README.md",
+      "sha256": "edac5626b5b3a48cf1cada49e85fcf071e52d369a0c1f2d2a30253433be774fa",
+      "size": 368
+    },
+    {
+      "path": "FOR_AGENT/artifacts/project/TASK.md",
+      "sha256": "9ac65e4222d07e8dd10e39a6e58dbd7225ba9dffc73f88963f2c3506d8369a6a",
+      "size": 193
+    },
+    {
+      "path": "FOR_AGENT/artifacts/project/deliverable-format.md",
+      "sha256": "14e471ca679866df6658cb31f0c3efec1e11170cfce6b5b6e20f04865503eba0",
+      "size": 218
+    },
+    {
+      "path": "FOR_AGENT/artifacts/project/itinerary-v1.md",
+      "sha256": "576d2d2024d6338a8be6df731fb4f63bae6af0be9d7410e5f1ab7b3fe0369838",
+      "size": 107
+    },
+    {
+      "path": "FOR_AGENT/artifacts/project/options.csv",
+      "sha256": "99d1886916c33f7284d2086afe1d63bb91322804f957fbffb256876be92d8a45",
+      "size": 189
+    },
+    {
+      "path": "FOR_AGENT/artifacts/project/transport.md",
+      "sha256": "662ae6606a865ee1455cb897bc30e4a15c4e0b466cdf03734894c0f95eb27d73",
+      "size": 138
+    },
+    {
+      "path": "FOR_AGENT/events.jsonl",
+      "sha256": "4edc7b15c5768b0b3dfb44ef927a7e893334f5536adfbfbc963dd2ea7292d44a",
+      "size": 2034
+    },
+    {
+      "path": "FOR_AGENT/source-records/session-1.jsonl",
+      "sha256": "b3882d4de82eda1fa01c9ee4edb6848e4cb6cfe51e34d6a58a8d39f42c3ffde2",
+      "size": 1551
+    },
+    {
+      "path": "FOR_AGENT/state.json",
+      "sha256": "cc36029f12aba6060712ee6e5a0a627fc8b009bb2c51970856e346ec275f6b65",
+      "size": 631
+    },
+    {
+      "path": "READ_ME.html",
+      "sha256": "8180c644542a3a81a1f1ecf7a79545b80a5939ab93f44b9e106912ca955f2458",
+      "size": 55330
+    }
+  ],
+  "limitations": [
+    "No automatic summary or lesson extraction.",
+    "No PDF text extraction or target-agent compatibility verification.",
+    "No parent history import or append in this version.",
+    "Checksums verify consistency, not authorship or semantic truth."
+  ],
+  "manifest_sha256": "40e69689e2d0b31b50c1bbbcfcf2ab0272d17487f52982a8ba6cfbb27e29d879",
+  "package_id": "9dd8ed9a-56db-41ea-bd59-78467b9394bd",
+  "parents": [],
+  "reader_language": "en",
+  "revision_id": "d1f87f82-3312-4b52-ad50-58f1101cb6cd",
+  "schema_version": "0.1.12",
+  "selection_scope": "selected",
+  "source_records": "selected-excerpts",
+  "state_authorship": "sender-provided",
+  "title": "Example · Travel planning"
+}

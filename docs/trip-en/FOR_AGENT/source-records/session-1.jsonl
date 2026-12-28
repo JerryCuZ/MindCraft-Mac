@@ -1,0 +1,7 @@
+{"event_id": "t1", "actor_id": "sender", "event_type": "message", "timestamp": "2026-10-10T09:00:00-04:00", "content": "Initial idea: four people, Nov 6-8, USD 1000 total including rooms and transport."}
+{"event_id": "t2", "actor_id": "sender", "event_type": "message", "timestamp": "2026-10-12T09:00:00-04:00", "content": "Replace the dates in t1: Nov 7-9, two nights, America/New_York. Four people remain."}
+{"event_id": "t3", "actor_id": "lee", "event_type": "message", "timestamp": "2026-10-12T10:00:00-04:00", "content": "I prefer the cheapest hotel, but this is only a preference."}
+{"event_id": "t4", "actor_id": "sender", "event_type": "message", "timestamp": "2026-10-12T11:00:00-04:00", "content": "Hard requirement: step-free access and at most 10 minutes walking to the station. Do not share private reasons."}
+{"event_id": "t5", "actor_id": "source-agent", "event_type": "note", "timestamp": "2026-10-12T12:00:00-04:00", "content": "Synthetic failure observation: H1 looked cheaper but has stairs and a 25-minute walk; do not use its old quote as a current offer."}
+{"event_id": "t6", "actor_id": "sender", "event_type": "message", "timestamp": "2026-10-13T09:00:00-04:00", "content": "Replace t1 budget: USD 1100 maximum for all four people combined, lodging and return trains only. Meals excluded. No car rental."}
+{"event_id": "t7", "actor_id": "sender", "event_type": "message", "timestamp": "2026-10-13T10:00:00-04:00", "content": "Use supplied estimates offline. Flag availability and expired quotes; do not invent a live lookup."}

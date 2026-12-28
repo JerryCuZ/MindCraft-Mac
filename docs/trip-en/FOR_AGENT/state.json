@@ -1,0 +1,16 @@
+{
+  "constraints": [
+    {
+      "source_event_ids": [],
+      "text": "Synthetic offline exercise; preserve current decisions and report unknowns. Do not perform external actions."
+    }
+  ],
+  "goal": {
+    "source_event_ids": [],
+    "text": "Continue the travel plan from the latest confirmed decisions. Save revised-itinerary.md and budget.csv in project/. Explain trade-offs and unresolved items with evidence; do not make bookings."
+  },
+  "next_step": {
+    "source_event_ids": [],
+    "text": "Read the source records and versioned files before producing the requested deliverables. Cite record IDs and file paths."
+  }
+}

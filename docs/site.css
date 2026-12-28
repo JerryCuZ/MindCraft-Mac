@@ -27,6 +27,7 @@ h2 { font-size:clamp(28px,3.7vw,46px); letter-spacing:-.035em }
 .primary:hover { color:white; background:#3f3b37; text-decoration:none }
 .meta,footer { font-size:14px; color:var(--sub) }
 .meta { margin-top:18px }
+.hero .meta a { display:inline-block; margin-top:4px }
 .relay { min-width:0; width:100%; max-width:464px; justify-self:center; position:relative }
 .relay::before { content:""; position:absolute; inset:-14% -5%; background:radial-gradient(ellipse,#ffdbab84,transparent 70%); z-index:-1 }
 .relay svg { fill:none; stroke:currentColor; stroke-width:1.9; stroke-linejoin:round; stroke-linecap:round }
@@ -74,7 +75,10 @@ figcaption { padding-top:15px; display:flex; gap:22px; align-items:baseline; jus
 figcaption a { white-space:nowrap }
 ol { margin-bottom:6px; padding-left:24px; font-size:16px }
 .next { padding:39px 0 52px; border-top:1px solid var(--line) }
-.next p { margin:17px 0 22px; max-width:740px; color:var(--sub) }
+.next p { margin:16px 0; max-width:740px; color:var(--sub) }
+.next .actions { margin-top:24px }
+.next .project { margin:30px 0 0; border-left:3px solid var(--accent); padding:4px 0 4px 16px }
+.project a { display:block; width:fit-content; font-weight:600; color:var(--ink); margin-top:4px }
 footer { border-top:1px solid var(--line); padding:23px 0 48px; flex-wrap:wrap; gap:14px }
 @media (max-width:930px) {
  .hero { gap:4%; grid-template-columns:1fr 1fr }

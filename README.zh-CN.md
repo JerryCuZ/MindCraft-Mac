@@ -6,7 +6,7 @@
 
 接手的人解压后，打开 `READ_ME.html` 就能读。能使用 MindCraft 的本机 AI 助手可以先验包，再从 `FOR_AGENT/HANDOFF.md` 开始。两边都能看到你选的原话、更正和你写下的理由。
 
-**[带上自己的聊天记录](#带上自己的聊天记录)**　·　[看 40 秒中文演示](https://jerrycuz.github.io/MindCraft-Mac/zh.html#watch)　·　[免安装体验收件页](https://jerrycuz.github.io/MindCraft-Mac/trip-zh/READ_ME.html)
+**[看实录 · Claude → Codex，44 秒](https://jerrycuz.github.io/MindCraft-Mac/zh.html#handoff)**　·　[带上自己的聊天记录](#带上自己的聊天记录)　·　[旅行演示，40 秒](https://jerrycuz.github.io/MindCraft-Mac/zh.html#watch)　·　[打开旅行交接包](https://jerrycuz.github.io/MindCraft-Mac/trip-zh/READ_ME.html)
 
 **[免费下载 Mac 版](https://github.com/JerryCuZ/MindCraft-Mac/releases/download/v0.1-preview.1/MindCraft-macOS-arm64.zip)** · 仅限 Apple 芯片 · 0.1 预览版（249）· 15.4 MB · 无需登录
 
@@ -52,17 +52,15 @@ SHA-256 `88134e07a769520e110aa302ce0ea75cdafcbe2983f9800e6bcf49b6d500c37a`
 
 ## 带上自己的聊天记录
 
-在 MindCraft 里点 **添加对话**，从 Codex、Claude 或 DeepSeek 选取对话。用的是其他平台？选 **粘贴文本**，把需要的片段贴进来。相关文件要另外添加。
+Claude 对话的标题还是「月报导出支持 CSV 和 PDF」。真正决定下一步的，是聊到一半时这句话。
 
-比如，你在 Claude 里讨论报表怎么导出，准备换到 Codex 写代码。中间有这么一段对话。
+> 计划有变。财务得自己改数字，所以这次只做 CSV，PDF 先不做。把任务改成一句话。
 
-> **你**　报表能不能导出 CSV 和 PDF 两种格式？
->
-> **Claude**　PDF 里要带上图表吗？
->
-> **你**　PDF 先不做了。财务还得改数字，给他们 CSV 就行。
+1. **找到对话。** 在 Claude 桌面版打开目标对话。在 MindCraft 点 **添加对话 → Claude**。授权后，输入「月报导出」，按当前对话的标题查找。核对结果，点 **加入这场对话**。
+2. **选好消息。** 勾选原始需求、Claude 的第一版答复和改需求的这句话。在交接说明里请对方写一条验收标准并说明原因，生成并保存 ZIP。
+3. **交给 Codex。** 把 ZIP 放到本机 Codex 新会话能访问的位置，告诉它「先用 MindCraft 验包，再按包里的要求接着做」。演示里，Codex 写出了验收标准，也说清了为什么先不做 PDF。财务得自己改数字，所以这次只导出 CSV。
 
-把最初的要求和最后那句改动一起选上，附上最新代码，在说明里写明要做 CSV 导出。如果 Mac 上的 Codex 能使用 MindCraft，就可以告诉它「先用 MindCraft 验包，再按我们商量好的方案做导出」。同事打开同一份交接包，也能看到为什么 PDF 先不做。
+在 **添加对话** 里也可以选 Codex 或 DeepSeek。其他平台的片段可以用 **粘贴文本** 加入。需要的文件单独添加。
 
 发送前，预览一下有没有缺失的消息或节选。只有选中的消息和文件会随说明一起发出。草稿留在自己的 Mac 上，平台账号之间不会自动同步聊天记录。
 

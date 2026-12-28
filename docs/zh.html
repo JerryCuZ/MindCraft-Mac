@@ -33,7 +33,7 @@
 <header>
  <a href="https://github.com/JerryCuZ/MindCraft-Mac#readme"><img src="wordmark.svg" width="177" height="39" alt="MindCraft"></a>
  <nav aria-label="MindCraft">
-  <a class="wide" href="#watch">看演示</a>
+  <a class="wide" href="#handoff">看演示</a>
   <a href="index.html" lang="en">English</a>
   <a href="https://github.com/JerryCuZ/MindCraft-Mac#readme">GitHub ↗</a>
  </nav>
@@ -44,8 +44,8 @@
    <h1 id="intro">换个 AI，<br>不用从头讲起。</h1>
    <p class="lede">选好聊天记录，附上文件，写下下一步。MindCraft 把它们打成一个 ZIP。换 AI 或交给同事时，对方能从原话里查到后来改了什么。</p>
    <div class="actions">
-    <a class="primary" href="#example">打开交接示例 ↓</a>
-    <a href="#watch">看 40 秒演示</a>
+    <a class="primary" href="#handoff">看 Claude → Codex 实录 · 44 秒 ↓</a>
+    <a href="#example">试试旅行示例</a>
    </div>
    <p class="meta">看示例无需安装或登录。 <a href="https://github.com/JerryCuZ/MindCraft-Mac/blob/main/README.zh-CN.md">Apple 芯片 Mac 免费预览版 ↗</a></p>
   </div>
@@ -78,12 +78,33 @@
    </div>
   </figure>
  </section>
+ <section class="film" id="handoff" aria-labelledby="handoff-title">
+  <div class="watch-title"><h2 id="handoff-title">在 Claude 里改了需求，换到 Codex 接着做</h2><a href="index.html#handoff">Watch in English →</a></div>
+  <p class="premise">对话标题还写着「CSV 和 PDF」，但聊到一半，计划变了。Codex 能看出这次到底要做什么，为什么改吗？</p>
+  <figure>
+   <video width="1600" height="900" controls playsinline preload="none" poster="handoff-zh.png" aria-labelledby="handoff-title" aria-describedby="handoff-transcript">
+    <source src="handoff-zh.mp4" type="video/mp4">
+    <a href="handoff-zh.mp4">单独打开 MP4</a>
+   </video>
+   <figcaption>
+    <details id="handoff-transcript">
+     <summary>查看操作步骤和结果 · 44 秒，无声，配中文字幕</summary>
+     <ol><li>在 Claude 桌面版打开目标对话。在 MindCraft 点「添加对话」，选 Claude。授权后，输入「月报导出」，按当前对话的标题查找。</li><li>核对标题，点「加入这场对话」。读到四条消息，只勾选原始需求、Claude 的第一版答复和改需求的那句话。最后一条答复留在原处。</li><li>在交接说明里请对方写一条验收标准并说明原因。生成 ZIP，把它交给新开的 Codex 会话。</li><li>Codex 先用 MindCraft 验包，读完三条消息后写出验收标准。月报只导出 CSV，数据要和页面一致。财务需要自己改数字，所以 PDF 先不做。</li></ol>
+     <p>用虚构任务实机录制。末段控制台展示 Codex 命令行的实际输入和部分输出。测试指定了验包和读取方式。片中剪去了等待时间，遮住了记录编号。</p>
+    </details>
+    <a href="handoff-zh.mp4">单独打开 MP4 ↗</a>
+   </figcaption>
+  </figure>
+ </section>
  <section class="cost" id="example" aria-labelledby="example-title">
   <div>
    <p class="eyebrow">打开一份交接包</p>
    <h2 id="example-title">四个人的旅行计划</h2>
    <p>第一条消息里，预算是 1,000 美元。后来有人改了金额，还说明了哪些开销算在内。把这两条都选上，接手的人和 AI 就能从原话里找到依据。</p>
-   <a href="trip-zh/READ_ME.html">打开对话原文 ↗</a>
+   <div class="actions">
+    <a href="trip-zh/READ_ME.html">打开对话原文 ↗</a>
+    <a href="#watch">看旅行演示 · 40 秒 ↓</a>
+   </div>
    <p class="meta">虚构示例 · 中文界面，英文原件 · 7 条记录，6 个文件</p>
   </div>
   <div class="exercise">
@@ -101,8 +122,8 @@
    </details>
   </div>
  </section>
- <section id="watch" aria-labelledby="film">
-  <div class="watch-title"><h2 id="film">用 MindCraft 做一次交接</h2><a href="index.html#watch">Watch in English →</a></div>
+ <section class="film" id="watch" aria-labelledby="film">
+  <div class="watch-title"><h2 id="film">用内置旅行示例做一次交接</h2><a href="index.html#watch">Watch in English →</a></div>
   <figure>
    <video width="1600" height="900" controls playsinline preload="none" poster="cover-zh.png" aria-label="查看文字步骤 · 无声，配中文字幕" aria-describedby="transcript">
     <source src="travel-zh.mp4" type="video/mp4">
@@ -114,7 +135,7 @@
   </figure>
  </section>
  <section id="agent" class="next" aria-labelledby="onward">
-  <h2 id="onward">让新 AI 接着做</h2>
+  <h2 id="onward">把旅行计划交给新 AI</h2>
   <p>下载旅行示例，在支持 ZIP 的新对话里附上它，试着说「按改过的预算继续做计划。先告诉我四个人的上限和依据，别预订。」</p>
   <p>如果本机助手能使用 MindCraft，请它先验包，通过后再读 FOR_AGENT/HANDOFF.md。</p>
   <p>对话不支持 ZIP？在 MindCraft 的交接包预览里选「交给聊天 AI」，分享阅读版 TXT，按需另附文件。</p>
@@ -122,7 +143,7 @@
     <a href="travel-zh.zip" download class="primary">下载旅行示例 ZIP</a>
     <a href="https://github.com/JerryCuZ/MindCraft-Mac/blob/main/README.zh-CN.md">获取 Mac 版 MindCraft ↗</a>
   </div>
-  <p class="project">在 Claude 里改了需求，换到 Codex 写代码。怎么让它知道这次只做 CSV，PDF 先放一放？ <a href="https://github.com/JerryCuZ/MindCraft-Mac/blob/main/README.zh-CN.md#带上自己的聊天记录">看 Claude → Codex 交接示例 ↗</a></p>
+  <p class="project">想用自己的聊天记录试一遍？ <a href="https://github.com/JerryCuZ/MindCraft-Mac/blob/main/README.zh-CN.md#带上自己的聊天记录">在 GitHub 查看 Claude → Codex 交接步骤 ↗</a></p>
  </section>
 </main>
 <footer>

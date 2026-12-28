@@ -6,7 +6,7 @@ English · [简体中文](README.zh-CN.md)
 
 A teammate can unzip it and open `READ_ME.html` in a browser. A local AI agent with access to MindCraft can verify the ZIP, then start with `FOR_AGENT/HANDOFF.md`. Both can check the original messages, corrections and any reasons you shared.
 
-**[Move your own chat](#move-your-own-chat)** · [Watch the 40-second demo](https://jerrycuz.github.io/MindCraft-Mac/#watch) · [Open a sample handoff](https://jerrycuz.github.io/MindCraft-Mac/trip-en/READ_ME.html)
+**[Watch Claude → Codex in 44 seconds](https://jerrycuz.github.io/MindCraft-Mac/#handoff)** · [Move your own chat](#move-your-own-chat) · [Travel demo (40s)](https://jerrycuz.github.io/MindCraft-Mac/#watch) · [Open the travel handoff](https://jerrycuz.github.io/MindCraft-Mac/trip-en/READ_ME.html)
 
 **[Download MindCraft for Mac](https://github.com/JerryCuZ/MindCraft-Mac/releases/download/v0.1-preview.1/MindCraft-macOS-arm64.zip)** · Free · Apple silicon only · 0.1 preview (249) · 15.4 MB · No sign-in
 
@@ -52,17 +52,15 @@ To revisit your copy, choose **Open materials → Saved handoffs → View handof
 
 ## Move your own chat
 
-In MindCraft, choose **Add a conversation**. Pick a chat from Codex, Claude or DeepSeek, or choose **Paste text** for an excerpt from another tool. Attach any files you need separately.
+The Claude chat is called *Monthly report exports in CSV and PDF*. The most important part is a message halfway through.
 
-Say you’ve been planning a feature in Claude and you’re ready to build it in Codex. Here’s the exchange you want to bring along.
+> Skip PDF for now and give me one sentence on CSV only, since Finance needs to edit the numbers.
 
-> **You** — Can we export the report as CSV and PDF?
->
-> **Claude** — Should the PDF include the charts?
->
-> **You** — Let’s skip the PDF for now. Finance needs a CSV so they can edit the numbers.
+1. **Find the chat.** Open it in Claude Desktop. In MindCraft, choose **Add a conversation → Claude**. With permission, MindCraft can match the open chat’s title. Search for “Monthly report”, check the result and choose **Add conversation**.
+2. **Pick the messages.** Select the original request, Claude’s first reply and the correction. In the handoff note, ask for one acceptance criterion and the reason behind it. Create and save the ZIP.
+3. **Continue in Codex.** Give the ZIP to a new session with access to MindCraft on your Mac. Ask it to verify the ZIP with MindCraft first, then follow the note. In the demo, Codex keeps CSV, defers PDF and explains why Finance needs an editable file.
 
-Include the correction along with the original request. Add the current code and a note asking for the CSV export. If Codex can use MindCraft on your Mac, try “Verify this ZIP with MindCraft, then build the export we agreed on.” A teammate can open the same handoff and see why PDF can wait.
+You can also choose Codex or DeepSeek in **Add a conversation**, or use **Paste text** for an excerpt from another tool. Add any files you need separately.
 
 Check the preview for gaps or excerpts before sharing. Only the messages and files you select travel with your note. Your draft stays on your Mac. The handoff gives the new chat context without syncing your accounts.
 

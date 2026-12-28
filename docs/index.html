@@ -33,7 +33,7 @@
 <header>
  <a href="https://github.com/JerryCuZ/MindCraft-Mac#readme"><img src="wordmark.svg" width="177" height="39" alt="MindCraft"></a>
  <nav aria-label="MindCraft">
-  <a class="wide" href="#watch">Watch the demo</a>
+  <a class="wide" href="#handoff">Watch the demo</a>
   <a href="zh.html" lang="zh-CN">简体中文</a>
   <a href="https://github.com/JerryCuZ/MindCraft-Mac#readme">GitHub ↗</a>
  </nav>
@@ -44,8 +44,8 @@
    <h1 id="intro">Switch AI tools.<br>Keep the context.</h1>
    <p class="lede">Choose the messages that matter, add files and jot down what’s next. MindCraft puts them in one ZIP so another AI or a teammate can check what changed and pick up from there.</p>
    <div class="actions">
-    <a class="primary" href="#example">Open a sample handoff ↓</a>
-    <a href="#watch">Watch the 40s demo</a>
+    <a class="primary" href="#handoff">Watch Claude → Codex · 44s ↓</a>
+    <a href="#example">Try the travel example</a>
    </div>
    <p class="meta">Read the sample without installing an app or signing in. <a href="https://github.com/JerryCuZ/MindCraft-Mac#readme">Free preview for Apple silicon Macs ↗</a></p>
   </div>
@@ -78,12 +78,33 @@
    </div>
   </figure>
  </section>
+ <section class="film" id="handoff" aria-labelledby="handoff-title">
+  <div class="watch-title"><h2 id="handoff-title">Pick up a Claude conversation in Codex</h2><a href="zh.html#handoff">看中文版 →</a></div>
+  <p class="premise">The chat title still says “CSV and PDF”. Halfway through, the plan changed. Can Codex spot the change and explain why?</p>
+  <figure>
+   <video width="1600" height="900" controls playsinline preload="none" poster="handoff-en.png" aria-labelledby="handoff-title" aria-describedby="handoff-transcript">
+    <source src="handoff-en.mp4" type="video/mp4">
+    <a href="handoff-en.mp4">Open MP4</a>
+   </video>
+   <figcaption>
+    <details id="handoff-transcript">
+     <summary>Read the steps and the result · 44s, silent with English captions</summary>
+     <ol><li>Open the chat in Claude Desktop. In MindCraft, choose Add a conversation → Claude. With permission, search the open chat’s title for “Monthly report”.</li><li>Check the title and add the conversation. All four messages load. Select the original request, Claude’s first reply and the correction. Leave the final reply out.</li><li>Ask for one acceptance criterion and the reason behind it in the handoff note. Create the ZIP and give it to a fresh Codex session.</li><li>Codex uses MindCraft to verify the ZIP before reading the three messages. It writes a testable requirement for editable CSV export and explains that PDF can wait because Finance needs to edit the numbers.</li></ol>
+     <p>Recorded with a fictional task. The console shows selected live input and output from Codex CLI. The test specified how to verify and read the ZIP. We cut pauses and hid record IDs.</p>
+    </details>
+    <a href="handoff-en.mp4">Open MP4 ↗</a>
+   </figcaption>
+  </figure>
+ </section>
  <section class="cost" id="example" aria-labelledby="example-title">
   <div>
    <p class="eyebrow">A handoff you can open</p>
    <h2 id="example-title">A trip for four</h2>
    <p>The first message says $1,000. A later one changes the budget and explains what it covers. Include both and the next person or AI can check the decision in your own words.</p>
-   <a href="trip-en/READ_ME.html">Read the conversation ↗</a>
+   <div class="actions">
+    <a href="trip-en/READ_ME.html">Read the conversation ↗</a>
+    <a href="#watch">Watch the travel demo · 40s ↓</a>
+   </div>
    <p class="meta">Fictional chat · 7 records and 6 files</p>
   </div>
   <div class="exercise">
@@ -101,8 +122,8 @@
    </details>
   </div>
  </section>
- <section id="watch" aria-labelledby="film">
-  <div class="watch-title"><h2 id="film">Make a handoff in MindCraft</h2><a href="zh.html#watch">看中文版 →</a></div>
+ <section class="film" id="watch" aria-labelledby="film">
+  <div class="watch-title"><h2 id="film">Plan a trip with the built-in example</h2><a href="zh.html#watch">看中文版 →</a></div>
   <figure>
    <video width="1600" height="900" controls playsinline preload="none" poster="cover-en.png" aria-label="Read the steps · Silent, with English captions" aria-describedby="transcript">
     <source src="travel-en.mp4" type="video/mp4">
@@ -114,15 +135,15 @@
   </figure>
  </section>
  <section id="agent" class="next" aria-labelledby="onward">
-  <h2 id="onward">Give the handoff to another AI</h2>
+  <h2 id="onward">Give the travel plan to another AI</h2>
   <p>Download the sample and attach it to a new chat that accepts ZIPs. Try “Continue planning with the revised budget. Show me the limit for all four travelers and the message that set it. Don’t book anything.”</p>
   <p>If your local agent can run MindCraft, ask it to verify the ZIP before reading FOR_AGENT/HANDOFF.md.</p>
   <p>Can’t upload a ZIP? In the MindCraft preview, choose Use in a chat AI. Share the text copy and attach any files you need separately.</p>
   <div class="actions">
-    <a href="travel-en.zip" download class="primary">Download the example ZIP</a>
+    <a href="travel-en.zip" download class="primary">Download the travel ZIP</a>
     <a href="https://github.com/JerryCuZ/MindCraft-Mac#readme">Get MindCraft for Mac ↗</a>
   </div>
-  <p class="project">The original request was for CSV and PDF. How do you tell Codex the team only needs CSV for now? <a href="https://github.com/JerryCuZ/MindCraft-Mac#move-your-own-chat">See the Claude → Codex example ↗</a></p>
+  <p class="project">Ready to try it with your own conversation? <a href="https://github.com/JerryCuZ/MindCraft-Mac#move-your-own-chat">Follow the Claude → Codex steps on GitHub ↗</a></p>
  </section>
 </main>
 <footer>

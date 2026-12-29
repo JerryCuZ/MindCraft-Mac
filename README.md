@@ -8,9 +8,9 @@ A teammate can unzip it and open `READ_ME.html` in a browser. A local AI agent w
 
 **[Watch Claude → Codex in 44 seconds](https://jerrycuz.github.io/MindCraft-Mac/#handoff)** · [Move your own chat](#move-your-own-chat) · [Travel demo (40s)](https://jerrycuz.github.io/MindCraft-Mac/#watch) · [Open the travel handoff](https://jerrycuz.github.io/MindCraft-Mac/trip-en/READ_ME.html)
 
-**[Download MindCraft for Mac](https://github.com/JerryCuZ/MindCraft-Mac/releases/download/v0.1-preview.1/MindCraft-macOS-arm64.zip)** · Free · Apple silicon only · 0.1 preview (249) · 15.4 MB · No sign-in
+**[Download MindCraft for Mac](https://github.com/JerryCuZ/MindCraft-Mac/releases/download/v0.1-preview.2/MindCraft-macOS-arm64.zip)** · Free · Apple silicon only · 0.1 preview (253) · 15.4 MB · No sign-in
 
-**Your Mac may block the first launch.** This preview has no Apple Developer ID signature or notarization. Gatekeeper blocked it on the test Mac.
+**Your Mac may block the first launch.** This preview has no Apple Developer ID signature or notarization. It did not pass the Gatekeeper check on our test Mac.
 
 Prefer to explore offline? [Download the gallery and bookmark examples](https://github.com/JerryCuZ/MindCraft-Mac/raw/refs/heads/main/MindCraft-examples.zip), unzip them and open `START.html`. This collection is for browsing. No app needed.
 
@@ -18,7 +18,7 @@ Prefer to explore offline? [Download the gallery and bookmark examples](https://
 
 ## Install on a Mac
 
-Already have MindCraft? Keep your copy and try the travel example below.
+Already have MindCraft? Keep your current copy. If you update, save your work and quit the old version first. Run only one copy at a time. macOS may ask you to confirm permissions again.
 
 1. Choose **Download MindCraft for Mac** above. In Downloads, double-click `MindCraft-macOS-arm64.zip` to unzip it. The green **Code** button downloads repository files.
 2. Drag **MindCraft** into **Applications** and double-click it there. If it opens, you’re ready for your first handoff.
@@ -30,13 +30,13 @@ Only consider [an exception for MindCraft](https://support.apple.com/en-us/10244
 <details>
 <summary>Check the download and macOS version</summary>
 
-[Download the checksum](https://github.com/JerryCuZ/MindCraft-Mac/releases/download/v0.1-preview.1/SHA256SUMS.txt) · `MindCraft-macOS-arm64.zip`
+[Download the checksum](https://github.com/JerryCuZ/MindCraft-Mac/releases/download/v0.1-preview.2/SHA256SUMS.txt) · `MindCraft-macOS-arm64.zip`
 
-SHA-256 `88134e07a769520e110aa302ce0ea75cdafcbe2983f9800e6bcf49b6d500c37a`
+SHA-256 `080eae02629113c628f156d2b404f724a80ace2be4067af46bb8a294095407ad`
 
 To compare the file, type `shasum -a 256` and a space in Terminal, drag in the original ZIP and press Return. Stop if any of the 64 characters differ. A match checks the file’s contents. It can’t establish that the app is safe.
 
-The test Mac already had a copy of MindCraft. On that Apple silicon Mac running macOS 27.2.1, the download opened a handoff after the exception and reopened normally. A clean install, a second Mac and the listed minimum of macOS 11.3 remain untested.
+The test Mac already had a copy of MindCraft and runs macOS 27.2.1 on Apple silicon. A clean install, a second Mac and the listed minimum of macOS 11.3 remain untested.
 
 </details>
 

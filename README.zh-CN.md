@@ -8,9 +8,9 @@
 
 **[看实录 · Claude → Codex，44 秒](https://jerrycuz.github.io/MindCraft-Mac/zh.html#handoff)**　·　[带上自己的聊天记录](#带上自己的聊天记录)　·　[旅行演示，40 秒](https://jerrycuz.github.io/MindCraft-Mac/zh.html#watch)　·　[打开旅行交接包](https://jerrycuz.github.io/MindCraft-Mac/trip-zh/READ_ME.html)
 
-**[免费下载 Mac 版](https://github.com/JerryCuZ/MindCraft-Mac/releases/download/v0.1-preview.1/MindCraft-macOS-arm64.zip)** · 仅限 Apple 芯片 · 0.1 预览版（249）· 15.4 MB · 无需登录
+**[免费下载 Mac 版](https://github.com/JerryCuZ/MindCraft-Mac/releases/download/v0.1-preview.2/MindCraft-macOS-arm64.zip)** · 仅限 Apple 芯片 · 0.1 预览版（253）· 15.4 MB · 无需登录
 
-**首次打开可能被拦截。** 此预览版没有 Apple Developer ID 签名，未经 Apple 公证。测试机上的 Gatekeeper 拦截了首次启动。
+**首次打开可能被拦截。** 此预览版没有 Apple Developer ID 签名，未经 Apple 公证。测试机上的 Gatekeeper 未放行此版本。
 
 想看别的场景？[下载画廊和书签示例合集](https://github.com/JerryCuZ/MindCraft-Mac/raw/refs/heads/main/MindCraft-examples.zip)，解压后打开 `START.html`。合集只供浏览，不用装 App。
 
@@ -18,7 +18,7 @@
 
 ## 首次安装
 
-已经装过 MindCraft？请保留原版，直接试做下面的旅行交接。
+已经装过 MindCraft？先保留原版。需要更新时，请先保存工作并退出旧版，切勿同时运行两份。新版本可能需要重新确认权限。
 
 1. 点页首的「免费下载 Mac 版」，在「下载」中双击 `MindCraft-macOS-arm64.zip` 解压。绿色 **Code** 按钮下载的是仓库文件。
 2. 把解压出来的 **MindCraft** 拖到「应用程序」，从那里双击打开。正常打开就可以试做第一份交接包了。
@@ -30,13 +30,13 @@
 <details>
 <summary>核对下载文件和系统版本</summary>
 
-[下载校验值](https://github.com/JerryCuZ/MindCraft-Mac/releases/download/v0.1-preview.1/SHA256SUMS.txt) · `MindCraft-macOS-arm64.zip`
+[下载校验值](https://github.com/JerryCuZ/MindCraft-Mac/releases/download/v0.1-preview.2/SHA256SUMS.txt) · `MindCraft-macOS-arm64.zip`
 
-SHA-256 `88134e07a769520e110aa302ce0ea75cdafcbe2983f9800e6bcf49b6d500c37a`
+SHA-256 `080eae02629113c628f156d2b404f724a80ace2be4067af46bb8a294095407ad`
 
 想自行核对文件，可以在 Mac 的「终端」输入 `shasum -a 256`，加一个空格，把下载的原始 ZIP 拖进去，按回车。逐位比对结果和上面的 64 个字符。不一致就停止。校验值能核对文件，不能证明应用安全。
 
-测试机是装过 MindCraft 的 Apple 芯片 Mac，系统为 macOS 27.2.1。为下载版单独确认后，能打开交接包，再次启动未被拦截。尚未在全新环境、第二台 Mac 或应用标注的最低版本 macOS 11.3 上验证首装。
+测试机是装过 MindCraft 的 Apple 芯片 Mac，系统为 macOS 27.2.1。尚未在全新环境、第二台 Mac 或应用标注的最低版本 macOS 11.3 上验证首装。
 
 </details>
 

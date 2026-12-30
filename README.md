@@ -10,7 +10,7 @@ A teammate can unzip it and open `READ_ME.html` in a browser. A local AI agent w
 
 **[Download MindCraft for Mac](https://github.com/JerryCuZ/MindCraft-Mac/releases/download/v0.1-preview.2/MindCraft-macOS-arm64.zip)** · Free · Apple silicon only · 0.1 preview (253) · 15.4 MB · No sign-in
 
-**Your Mac may block the first launch.** This preview has no Apple Developer ID signature or notarization. It did not pass the Gatekeeper check on our test Mac.
+**Your Mac may block the first launch.** This preview has no Apple Developer ID signature or notarization. Gatekeeper blocked the download by default on our test Mac.
 
 Prefer to explore offline? [Download the gallery and bookmark examples](https://github.com/JerryCuZ/MindCraft-Mac/raw/refs/heads/main/MindCraft-examples.zip), unzip them and open `START.html`. This collection is for browsing. No app needed.
 
@@ -25,7 +25,9 @@ Already have MindCraft? Keep your current copy. If you update, save your work an
 
 If the only warning says **Apple could not verify “MindCraft” is free of malware**, click **Done**. Stop if macOS reports damage, says the app will harm your Mac or detects malware.
 
-Only consider [an exception for MindCraft](https://support.apple.com/en-us/102445) if you trust the source and have verified that your download from `JerryCuZ/MindCraft-Mac` is intact. Go to **System Settings → Privacy & Security → Security**. Choose **Open Anyway** next to MindCraft and review the second prompt. macOS remembers this exception. If that option is missing or you’re unsure, leave protections on and try the offline examples above.
+Only consider [an exception for MindCraft](https://support.apple.com/en-us/102445) if you trust this build and have verified that your download from `JerryCuZ/MindCraft-Mac` is intact. In **System Settings → Privacy & Security → Security**, choose **Open Anyway** next to MindCraft. Check that the second prompt still names MindCraft before you confirm. Your Mac may ask you to authenticate.
+
+**Can’t find Open Anyway?** [The button appears for about an hour](https://support.apple.com/guide/mac-help/mh40617/mac). If you’ve waited longer, double-click the same app again and return to Settings. If the button is still missing or you’re unsure, stop here and try the offline examples.
 
 <details>
 <summary>Check the download and macOS version</summary>
@@ -36,7 +38,7 @@ SHA-256 `080eae02629113c628f156d2b404f724a80ace2be4067af46bb8a294095407ad`
 
 To compare the file, type `shasum -a 256` and a space in Terminal, drag in the original ZIP and press Return. Stop if any of the 64 characters differ. A match checks the file’s contents. It can’t establish that the app is safe.
 
-The test Mac already had a copy of MindCraft and runs macOS 27.2.1 on Apple silicon. A clean install, a second Mac and the listed minimum of macOS 11.3 remain untested.
+We tested build 253 on an Apple silicon Mac running macOS 27.2.1 with an existing MindCraft installation. After allowing this download, we saved a travel handoff, quit and reopened the app without another warning, then read the saved ZIP. We haven’t tested a clean install, a second Mac or the listed minimum of macOS 11.3.
 
 </details>
 

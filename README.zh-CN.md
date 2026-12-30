@@ -10,7 +10,7 @@
 
 **[免费下载 Mac 版](https://github.com/JerryCuZ/MindCraft-Mac/releases/download/v0.1-preview.2/MindCraft-macOS-arm64.zip)** · 仅限 Apple 芯片 · 0.1 预览版（253）· 15.4 MB · 无需登录
 
-**首次打开可能被拦截。** 此预览版没有 Apple Developer ID 签名，未经 Apple 公证。测试机上的 Gatekeeper 未放行此版本。
+**首次打开可能被拦截。** 此预览版没有 Apple Developer ID 签名，未经 Apple 公证。测试机上的 Gatekeeper 默认拦截了这份下载。
 
 想看别的场景？[下载画廊和书签示例合集](https://github.com/JerryCuZ/MindCraft-Mac/raw/refs/heads/main/MindCraft-examples.zip)，解压后打开 `START.html`。合集只供浏览，不用装 App。
 
@@ -25,7 +25,9 @@
 
 **如果只提示 Apple 无法验证 MindCraft 是否包含恶意软件**，请点「完成」。若提示应用已损坏、会损坏电脑或已检测到恶意软件，请停止。
 
-只有在你信任来源，确认下载来自 `JerryCuZ/MindCraft-Mac` 且文件完整时，才考虑[为这个 App 添加例外](https://support.apple.com/zh-cn/102445)。在 **系统设置 → 隐私与安全性 → 安全性** 找到 MindCraft 旁的「仍要打开」，再次核对提示。系统会记住例外。没有这个选项或拿不准时，请保留系统保护，改看上面的免安装示例。
+确认下载来自 `JerryCuZ/MindCraft-Mac`、文件完整且你信任这个版本后，才考虑[为这个 App 添加例外](https://support.apple.com/zh-cn/102445)。打开 **系统设置 → 隐私与安全性 → 安全性**，点 MindCraft 旁的「仍要打开」。再次弹窗时，确认显示的仍是 MindCraft 再继续。Mac 可能要求你验证身份。
+
+**找不到「仍要打开」？** [按钮通常只显示约一小时](https://support.apple.com/zh-cn/guide/mac-help/mh40617/mac)。如果隔了一段时间，可再双击同一份 App，然后回到设置。仍没有按钮或拿不准时，请停在这里，改看免安装示例。
 
 <details>
 <summary>核对下载文件和系统版本</summary>
@@ -36,7 +38,7 @@ SHA-256 `080eae02629113c628f156d2b404f724a80ace2be4067af46bb8a294095407ad`
 
 想自行核对文件，可以在 Mac 的「终端」输入 `shasum -a 256`，加一个空格，把下载的原始 ZIP 拖进去，按回车。逐位比对结果和上面的 64 个字符。不一致就停止。校验值能核对文件，不能证明应用安全。
 
-测试机是装过 MindCraft 的 Apple 芯片 Mac，系统为 macOS 27.2.1。尚未在全新环境、第二台 Mac 或应用标注的最低版本 macOS 11.3 上验证首装。
+我们在一台装过 MindCraft 的 Apple 芯片 Mac（macOS 27.2.1）上实测了 253。单独允许这份下载后，成功保存了旅行交接包。退出再打开时没有再次被拦，能读回保存的 ZIP。尚未在全新环境、第二台 Mac 或标注的最低版本 macOS 11.3 上验证。
 
 </details>
 

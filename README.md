@@ -78,14 +78,14 @@ Check the preview for gaps or excerpts before sharing. Only the messages and fil
 
 **In MindCraft** · Choose **Open materials → Choose files or folders**, select the original ZIP, then click **Read, reply or extract**. You can read it without creating a work folder.
 
-To reply without the app, send back your edits and a note about anything that’s still open.
+**Passing it on?** Even without the app, you can send back the updated file and a short note. Mention what changed, what still applies and what needs a decision.
 
 <details>
 <summary>See an example from a gallery’s Friday shift</summary>
 
 The gallery had seven panels ready for review. Then the next shift sent an update.
 
-> We’ve set aside one more A-2. Friday’s review is still at 09:40 in Room S. Our request to store the panels in Room P on Monday was turned down.
+> We’ve set aside one more A-2. Friday’s review is still at 09:40 in Room S. Only the team on duty can attend. Our request to store the panels in Room P on Monday was turned down.
 
 Here’s the updated list.
 

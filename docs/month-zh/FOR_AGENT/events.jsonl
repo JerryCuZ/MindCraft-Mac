@@ -1,0 +1,3 @@
+{"actor_id": "user", "content": "月报导出要支持 CSV 和 PDF。帮我写一句简短的开发任务，先不写代码。", "event_id": "m1", "event_type": "message", "source_ref": {"line": 1, "path": "source-records/demo.jsonl"}, "timestamp": null}
+{"actor_id": "assistant", "content": "开发任务：月报导出功能支持 CSV 和 PDF 两种格式，用户导出时可选择其一，导出内容与页面显示的月报数据一致。", "event_id": "m2", "event_type": "message", "source_ref": {"line": 2, "path": "source-records/demo.jsonl"}, "timestamp": null}
+{"actor_id": "user", "content": "计划有变。财务得自己改数字，所以这次只做 CSV，PDF 先不做。把任务改成一句话。", "event_id": "m3", "event_type": "message", "source_ref": {"line": 3, "path": "source-records/demo.jsonl"}, "timestamp": null}

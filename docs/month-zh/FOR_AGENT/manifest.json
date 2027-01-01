@@ -1,0 +1,53 @@
+{
+  "created_at": "2027-01-01T18:29:09.256859Z",
+  "entrypoint": "READ_ME.html",
+  "execution_status": "not-verified",
+  "files": [
+    {
+      "path": "FOR_AGENT/HANDOFF.md",
+      "sha256": "7064928238af62000a2c370d3f3b924504ffb71ab29ee0d90259f7758387edec",
+      "size": 6331
+    },
+    {
+      "path": "FOR_AGENT/START_HERE.md",
+      "sha256": "283a61bb1b519aab271e2003a99b1cea18a2f89d8ef71f39c62b6b15bcaa37cc",
+      "size": 66
+    },
+    {
+      "path": "FOR_AGENT/events.jsonl",
+      "sha256": "f9d120ec91facc1ed652f6889e45b163fd2815cb64046709a9a003638b75cce8",
+      "size": 845
+    },
+    {
+      "path": "FOR_AGENT/source-records/demo.jsonl",
+      "sha256": "a77507734c1efc240fd32d035323dfcc004795c0a05a5bb4c0f21ed19428f213",
+      "size": 653
+    },
+    {
+      "path": "FOR_AGENT/state.json",
+      "sha256": "f2b3836f46cb14eeeeb42b2818a4e68122bbeca7cd9e727c14ef9147016377cd",
+      "size": 233
+    },
+    {
+      "path": "READ_ME.html",
+      "sha256": "ce34ca523ad02ffc4adae6bb6925e52f77bffaa95f0cf16f360ecf7c52f5eb3c",
+      "size": 41569
+    }
+  ],
+  "limitations": [
+    "No automatic summary or lesson extraction.",
+    "No PDF text extraction or target-agent compatibility verification.",
+    "No parent history import or append in this version.",
+    "Checksums verify consistency, not authorship or semantic truth."
+  ],
+  "manifest_sha256": "32384b8e853968717f776636441982902dcc30026ab9a0cb4002659d4b6f99fc",
+  "package_id": "c54ced02-1d04-498c-af22-80a1b61d1c08",
+  "parents": [],
+  "reader_language": "zh",
+  "revision_id": "2a4d0739-ca35-4c41-a842-5df01880d338",
+  "schema_version": "0.1.12",
+  "selection_scope": "selected",
+  "source_records": "selected-excerpts",
+  "state_authorship": "sender-provided",
+  "title": "月报导出支持 CSV 和 PDF · 演示"
+}

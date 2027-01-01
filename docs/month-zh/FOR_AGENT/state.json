@@ -1,0 +1,11 @@
+{
+  "constraints": [],
+  "goal": {
+    "source_event_ids": [],
+    "text": "接着做月报导出。请按最新决定写一条验收标准，并说明原因。"
+  },
+  "next_step": {
+    "source_event_ids": [],
+    "text": ""
+  }
+}

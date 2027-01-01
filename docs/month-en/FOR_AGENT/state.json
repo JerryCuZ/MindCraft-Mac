@@ -1,0 +1,11 @@
+{
+  "constraints": [],
+  "goal": {
+    "source_event_ids": [],
+    "text": "Write one acceptance criterion for the monthly report export based on the latest decision. Explain why."
+  },
+  "next_step": {
+    "source_event_ids": [],
+    "text": ""
+  }
+}

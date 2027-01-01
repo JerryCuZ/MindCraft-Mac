@@ -1,0 +1,53 @@
+{
+  "created_at": "2027-01-01T18:29:09.249058Z",
+  "entrypoint": "READ_ME.html",
+  "execution_status": "not-verified",
+  "files": [
+    {
+      "path": "FOR_AGENT/HANDOFF.md",
+      "sha256": "889d1e8289eca60b116c8f1ea166819f08ebce7e54d7bddad6cef9361200f6c2",
+      "size": 6350
+    },
+    {
+      "path": "FOR_AGENT/START_HERE.md",
+      "sha256": "283a61bb1b519aab271e2003a99b1cea18a2f89d8ef71f39c62b6b15bcaa37cc",
+      "size": 66
+    },
+    {
+      "path": "FOR_AGENT/events.jsonl",
+      "sha256": "75985710ba4a4cc72679a0e840eb6563733e52d0012f0e24d2e330c7d8bdeaa6",
+      "size": 1111
+    },
+    {
+      "path": "FOR_AGENT/source-records/demo.jsonl",
+      "sha256": "e51dedd4b2b95930746c14584a9a625f2233bcff475b37c963187da3a7430990",
+      "size": 919
+    },
+    {
+      "path": "FOR_AGENT/state.json",
+      "sha256": "63febe8e9b880f21cc1fa0595b6744641b01ee680384d086eb00b1167ac8a84d",
+      "size": 252
+    },
+    {
+      "path": "READ_ME.html",
+      "sha256": "1bf901c0ab152cd838eb75f9af68e704aba2e068eb6a7b75c2c38b3fcfd10dd5",
+      "size": 42542
+    }
+  ],
+  "limitations": [
+    "No automatic summary or lesson extraction.",
+    "No PDF text extraction or target-agent compatibility verification.",
+    "No parent history import or append in this version.",
+    "Checksums verify consistency, not authorship or semantic truth."
+  ],
+  "manifest_sha256": "5baa2038be2357455911b0501427f518b1df52df264c50581e4b5e1b28d71875",
+  "package_id": "fec17c38-c995-4599-9d5b-440fc81a3fdb",
+  "parents": [],
+  "reader_language": "en",
+  "revision_id": "0f56cea7-7933-4c9d-a8a0-b6cf8c5ae317",
+  "schema_version": "0.1.12",
+  "selection_scope": "selected",
+  "source_records": "selected-excerpts",
+  "state_authorship": "sender-provided",
+  "title": "Monthly report exports in CSV and PDF · Demo"
+}

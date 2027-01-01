@@ -6,11 +6,13 @@ English · [简体中文](README.zh-CN.md)
 
 A teammate can unzip it and open `READ_ME.html` in a browser. A local AI agent with access to MindCraft can verify the ZIP, then start with `FOR_AGENT/HANDOFF.md`. Both can check the original messages, corrections and any reasons you shared.
 
-**[Watch Claude → Codex in 44 seconds](https://jerrycuz.github.io/MindCraft-Mac/#handoff)** · [Move your own chat](#move-your-own-chat) · [Travel demo (40s)](https://jerrycuz.github.io/MindCraft-Mac/#watch) · [Open the travel handoff](https://jerrycuz.github.io/MindCraft-Mac/trip-en/READ_ME.html)
+**[Watch Claude → Codex in 44 seconds](https://jerrycuz.github.io/MindCraft-Mac/#handoff)** · [Read the three messages from the demo](https://jerrycuz.github.io/MindCraft-Mac/month-en/READ_ME.html) · [Move your own chat](#move-your-own-chat)
 
 **[Download MindCraft for Mac](https://github.com/JerryCuZ/MindCraft-Mac/releases/download/v0.1-preview.2/MindCraft-macOS-arm64.zip)** · Free · Apple silicon only · 0.1 preview (253) · 15.4 MB · No sign-in
 
 **Your Mac may block the first launch.** This preview has no Apple Developer ID signature or notarization. Gatekeeper blocked the download by default on our test Mac.
+
+Planning a trip instead? [Watch the 40-second demo](https://jerrycuz.github.io/MindCraft-Mac/#watch) or [open the travel handoff](https://jerrycuz.github.io/MindCraft-Mac/trip-en/READ_ME.html).
 
 Prefer to explore offline? [Download the gallery and bookmark examples](https://github.com/JerryCuZ/MindCraft-Mac/raw/refs/heads/main/MindCraft-examples.zip), unzip them and open `START.html`. This collection is for browsing. No app needed.
 

@@ -6,13 +6,15 @@
 
 接手的人解压后，打开 `READ_ME.html` 就能读。能使用 MindCraft 的本机 AI 助手可以先验包，再从 `FOR_AGENT/HANDOFF.md` 开始。两边都能看到你选的原话、更正和你写下的理由。
 
-**[看实录 · Claude → Codex，44 秒](https://jerrycuz.github.io/MindCraft-Mac/zh.html#handoff)**　·　[带上自己的聊天记录](#带上自己的聊天记录)　·　[旅行演示，40 秒](https://jerrycuz.github.io/MindCraft-Mac/zh.html#watch)　·　[打开旅行交接包](https://jerrycuz.github.io/MindCraft-Mac/trip-zh/READ_ME.html)
+**[看实录 · Claude → Codex，44 秒](https://jerrycuz.github.io/MindCraft-Mac/zh.html#handoff)**　·　[读月报示例里的三条消息](https://jerrycuz.github.io/MindCraft-Mac/month-zh/READ_ME.html)　·　[带上自己的聊天记录](#带上自己的聊天记录)
 
 **[免费下载 Mac 版](https://github.com/JerryCuZ/MindCraft-Mac/releases/download/v0.1-preview.2/MindCraft-macOS-arm64.zip)** · 仅限 Apple 芯片 · 0.1 预览版（253）· 15.4 MB · 无需登录
 
 **首次打开可能被拦截。** 此预览版没有 Apple Developer ID 签名，未经 Apple 公证。测试机上的 Gatekeeper 默认拦截了这份下载。
 
-想看别的场景？[下载画廊和书签示例合集](https://github.com/JerryCuZ/MindCraft-Mac/raw/refs/heads/main/MindCraft-examples.zip)，解压后打开 `START.html`。合集只供浏览，不用装 App。
+换个场景试试。[看旅行演示，40 秒](https://jerrycuz.github.io/MindCraft-Mac/zh.html#watch) 或[打开旅行交接包](https://jerrycuz.github.io/MindCraft-Mac/trip-zh/READ_ME.html)。
+
+想离线看看？[下载画廊和书签示例合集](https://github.com/JerryCuZ/MindCraft-Mac/raw/refs/heads/main/MindCraft-examples.zip)，解压后打开 `START.html`。合集只供浏览，不用装 App。
 
 **只想读别人发来的交接包？** 无需安装。确认来源可信后，完整解压，打开 `READ_ME.html`。
 

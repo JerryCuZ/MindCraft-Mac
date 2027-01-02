@@ -2,9 +2,9 @@
 
 [![MindCraft · 换个 AI，不用从头讲起。把选好的聊天记录、文件和交接说明交给新 AI 或接手的人。](docs/cover-zh.png)](https://jerrycuz.github.io/MindCraft-Mac/zh.html)
 
-**换 AI 平台，把聊天记录和上下文一起带过去。** 选整段已导入的对话，或只选关键几句，附上相关文件，写下已经定了什么、接下来要做什么。MindCraft 会在 Mac 上把它们打成一个 ZIP。
+**换个 AI，不用从头讲起。** 选整段已导入的聊天记录，或只选关键几句，记得带上后来改主意的那条。附上文件，写下下一步，MindCraft 就能在 Mac 上把它们打成一个 ZIP。
 
-接手的人解压后，打开 `READ_ME.html` 就能读。能使用 MindCraft 的本机 AI 助手可以先验包，再从 `FOR_AGENT/HANDOFF.md` 开始。两边都能看到你选的原话、更正和你写下的理由。
+接手的人解压后，用浏览器打开 `READ_ME.html` 就能读。本机 AI 助手如果能使用 MindCraft，先验包，通过后再读 `FOR_AGENT/HANDOFF.md`。双方都能核对同一份原话和文件。
 
 **[看实录 · Claude → Codex，44 秒](https://jerrycuz.github.io/MindCraft-Mac/zh.html#handoff)**　·　[读月报示例里的三条消息](https://jerrycuz.github.io/MindCraft-Mac/month-zh/READ_ME.html)　·　[带上自己的聊天记录](#带上自己的聊天记录)
 
@@ -78,7 +78,7 @@ Claude 对话的标题还是「月报导出支持 CSV 和 PDF」。真正决定�
 
 **用 MindCraft**　点 **打开材料 → 选择收到的材料**，选原始 ZIP，再点 **阅读、回复或解压**。只想阅读时，无需建立工作文件夹。
 
-**还要交给下一位？** 没有 App 也能回复。发回改好的文件，再用几句话说清这次改了什么、哪些限制还有效、还有什么事等人拍板。
+**交回成果时**，附上改好的文件，用几句话说清改了什么、哪些限制还有效、什么事还等人拍板。如果要交给不同语言的同事，每一版都得让人看完就能接手。
 
 <details>
 <summary>看个例子，周五画廊要审几块展板？</summary>
@@ -107,7 +107,7 @@ Claude 对话的标题还是「月报导出支持 CSV 和 PDF」。真正决定�
 
 如果 Mac 上装了 MindCraft，AI 助手也能在本机运行命令，可以把交接包交给它，试着这样问。
 
-> 先用 MindCraft 验包，通过后再读。周五能审几块展板？帮我按表算一下。
+> 先用 MindCraft 验包，通过后再读。请用几句话告诉周五当班的同事，能审几块展板、怎么算的，还有哪些事不能做。
 
 验包后，助手可以从 `FOR_AGENT/HANDOFF.md` 开始读。这个任务不用装插件，也不用授权控制屏幕。验包能核对文件是否完整，发件人身份还得自己确认。
 

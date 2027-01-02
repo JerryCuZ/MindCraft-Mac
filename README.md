@@ -2,9 +2,9 @@ English · [简体中文](README.zh-CN.md)
 
 [![MindCraft · Switch AI tools. Keep the context. Bring selected chat history, files and next steps to a new AI or a teammate.](docs/cover-en.png)](https://jerrycuz.github.io/MindCraft-Mac/)
 
-**Take your chat history and context to another AI.** Choose an entire imported conversation or just the messages that matter. Add your files and a note about what’s decided and what’s next. MindCraft packs them into one ZIP on your Mac.
+**Move your chat history to another AI without starting over.** Pick a whole imported conversation or just the messages that matter, including the one where the plan changed. Add your files and a short note about what to do next. MindCraft makes one ZIP on your Mac.
 
-A teammate can unzip it and open `READ_ME.html` in a browser. A local AI agent with access to MindCraft can verify the ZIP, then start with `FOR_AGENT/HANDOFF.md`. Both can check the original messages, corrections and any reasons you shared.
+A teammate can unzip it and open `READ_ME.html` in a browser. A local AI agent with access to MindCraft can verify the ZIP first, then follow `FOR_AGENT/HANDOFF.md`. Both can check the same messages and files.
 
 **[Watch Claude → Codex in 44 seconds](https://jerrycuz.github.io/MindCraft-Mac/#handoff)** · [Read the three messages from the demo](https://jerrycuz.github.io/MindCraft-Mac/month-en/READ_ME.html) · [Move your own chat](#move-your-own-chat)
 
@@ -78,7 +78,7 @@ Check the preview for gaps or excerpts before sharing. Only the messages and fil
 
 **In MindCraft** · Choose **Open materials → Choose files or folders**, select the original ZIP, then click **Read, reply or extract**. You can read it without creating a work folder.
 
-**Passing it on?** Even without the app, you can send back the updated file and a short note. Mention what changed, what still applies and what needs a decision.
+**Handing it back?** Send the updated file with a short note. Say what changed, what still applies and what needs a decision. For a bilingual handoff, make sure someone who reads just one language knows what to do.
 
 <details>
 <summary>See an example from a gallery’s Friday shift</summary>
@@ -89,7 +89,7 @@ The gallery had seven panels ready for review. Then the next shift sent an updat
 
 Here’s the updated list.
 
-| Panel | Total | Set aside | Ready for review |
+| Panel | Total | Now set aside | Ready for review |
 | --- | ---: | ---: | ---: |
 | A-02 | 7 | 2 | 5 |
 | A-2 | 3 | 2 | 1 |
@@ -107,7 +107,7 @@ Here’s the updated list.
 
 If your assistant can run local commands on a Mac with MindCraft installed, give it the handoff ZIP and ask a question like this.
 
-> Use MindCraft to verify the ZIP before you read it. How many panels can we review on Friday? Show me how you counted them.
+> Use MindCraft to verify the ZIP before you read it. In a few lines, tell the Friday team how many panels they can review, how you counted them and what’s still off limits.
 
 After verification, the assistant can follow `FOR_AGENT/HANDOFF.md`. It doesn’t need a plugin or screen access for this. Verification checks the files. It can’t tell you who sent them.
 

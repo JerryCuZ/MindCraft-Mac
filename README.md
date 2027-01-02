@@ -61,7 +61,7 @@ The Claude chat is called *Monthly report exports in CSV and PDF*. The most impo
 > Skip PDF for now and give me one sentence on CSV only, since Finance needs to edit the numbers.
 
 1. **Find the chat.** Open it in Claude Desktop. In MindCraft, choose **Add a conversation → Claude**. With permission, MindCraft can match the open chat’s title. Search for “Monthly report”, check the result and choose **Add conversation**.
-2. **Pick the messages.** Select the original request, Claude’s first reply and the correction. In the handoff note, ask for one acceptance criterion and the reason behind it. Create and save the ZIP.
+2. **Pick the messages.** Select the original request, Claude’s first reply and the correction. The handoff note can be as short as “Write one acceptance criterion for the monthly report export based on the latest decision. Explain why.” Create and save the ZIP.
 3. **Continue in Codex.** Give the ZIP to a new session with access to MindCraft on your Mac. Ask it to verify the ZIP with MindCraft first, then follow the note. In the demo, Codex keeps CSV, defers PDF and explains why Finance needs an editable file.
 
 You can also choose Codex or DeepSeek in **Add a conversation**, or use **Paste text** for an excerpt from another tool. Add any files you need separately.
@@ -78,14 +78,14 @@ Check the preview for gaps or excerpts before sharing. Only the messages and fil
 
 **In MindCraft** · Choose **Open materials → Choose files or folders**, select the original ZIP, then click **Read, reply or extract**. You can read it without creating a work folder.
 
-**Handing it back?** Send the updated file with a short note. Say what changed, what still applies and what needs a decision. For a bilingual handoff, make sure someone who reads just one language knows what to do.
+**Handing it back?** Attach the updated file. Lead with the result, keep the limits clear and say what still needs a decision. If you write in two languages, read each version on its own. Could the next shift act on it?
 
 <details>
 <summary>See an example from a gallery’s Friday shift</summary>
 
 The gallery had seven panels ready for review. Then the next shift sent an update.
 
-> We’ve set aside one more A-2. Friday’s review is still at 09:40 in Room S. Only the team on duty can attend. Our request to store the panels in Room P on Monday was turned down.
+> Six panels are ready for internal review, down from seven. We set aside one more A-2. Only the team on duty can review them, Friday at 09:40 in Room S. No publication or installation. Monday storage in Room P was turned down. No need to find another room.
 
 Here’s the updated list.
 
@@ -95,7 +95,7 @@ Here’s the updated list.
 | A-2 | 3 | 2 | 1 |
 | A-08 | 2 | 0 | Out |
 
-**Six panels on Friday.** The extra A-2 is already set aside in the table. Only the team on duty can review the panels. Nothing’s cleared for publication or installation, and nobody needs to look for another storage room.
+**Why six?** Five A-02 panels plus one A-2. The table already accounts for the extra sample.
 
 </details>
 
